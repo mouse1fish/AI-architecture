@@ -1,0 +1,6 @@
+{
+    "mode": "api",
+    "api_base": "http://localhost:8080/v1",
+    "api_key": "sk-local",
+    "api_model": "local"
+}

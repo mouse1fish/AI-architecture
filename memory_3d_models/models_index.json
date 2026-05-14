@@ -1,0 +1,149 @@
+{
+  "ls3d_1775287820497": {
+    "model_unique_id": "ls3d_1775287820497",
+    "model_name": "你去搜搜网上关于椅子的图片，并存在你的记",
+    "logic_content": "你去搜搜网上关于椅子的图片，并存在你的记忆里，并创建3d模型",
+    "weight": 0.5,
+    "bind_thought_ids": [],
+    "logic_chain": [
+      "logic_core",
+      "logic_node_0"
+    ],
+    "created_at": "2026-04-04T15:30:20.497749",
+    "user_feedback": [],
+    "deduction_history": [],
+    "objects": [
+      {
+        "name": "logic_core",
+        "type": "sphere",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "color": "#00ff88",
+        "logic": "核心逻辑"
+      },
+      {
+        "name": "logic_node_0",
+        "type": "box",
+        "position": [
+          3.0,
+          0,
+          0.0
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "color": "#ff6b6b",
+        "logic": "你去搜搜网上关于椅子的图片，并存在你的记忆里，并创建3d模型"
+      }
+    ],
+    "file_path": "memory_3d_models\\ls3d_1775287820497.gltf"
+  },
+  "ls3d_1775289528974": {
+    "model_unique_id": "ls3d_1775289528974",
+    "model_name": "你搜索网上的椅子图片转化为你自己的3d建",
+    "logic_content": "你搜索网上的椅子图片转化为你自己的3d建模记忆",
+    "weight": 0.5,
+    "bind_thought_ids": [],
+    "logic_chain": [
+      "logic_core",
+      "logic_node_0"
+    ],
+    "created_at": "2026-04-04T15:58:48.974748",
+    "user_feedback": [],
+    "deduction_history": [],
+    "objects": [
+      {
+        "name": "logic_core",
+        "type": "sphere",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "color": "#00ff88",
+        "logic": "核心逻辑"
+      },
+      {
+        "name": "logic_node_0",
+        "type": "box",
+        "position": [
+          3.0,
+          0,
+          0.0
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "color": "#ff6b6b",
+        "logic": "你搜索网上的椅子图片转化为你自己的3d建模记忆"
+      }
+    ],
+    "file_path": "memory_3d_models\\ls3d_1775289528974.gltf"
+  },
+  "ls3d_1775293166198": {
+    "model_unique_id": "ls3d_1775293166198",
+    "model_name": "现代极简桌子",
+    "logic_content": "现代极简主义桌子设计：深色哑光桌面，圆角边缘，隐藏式收纳，嵌入式插座，尺寸60x45x75cm，放置在静谧空间房间中央",
+    "weight": 0.8,
+    "bind_thought_ids": [],
+    "logic_chain": [
+      "logic_core",
+      "logic_node_0"
+    ],
+    "created_at": "2026-04-04T16:59:26.198863",
+    "user_feedback": [],
+    "deduction_history": [],
+    "objects": [
+      {
+        "name": "logic_core",
+        "type": "sphere",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.8,
+          1.8,
+          1.8
+        ],
+        "color": "#00ff88",
+        "logic": "核心逻辑"
+      },
+      {
+        "name": "logic_node_0",
+        "type": "box",
+        "position": [
+          3.3,
+          0,
+          0.0
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "color": "#ff6b6b",
+        "logic": "现代极简主义桌子设计：深色哑光桌面，圆角边缘，隐藏式收纳，嵌入式插座，尺寸60x45x75cm，放置"
+      }
+    ],
+    "file_path": "memory_3d_models\\ls3d_1775293166198.gltf"
+  }
+}

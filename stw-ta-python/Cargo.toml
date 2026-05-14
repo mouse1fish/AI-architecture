@@ -1,0 +1,15 @@
+[package]
+name = "stw-ta-python"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "stw_ta_python"
+crate-type = ["cdylib"]
+
+[dependencies]
+stw_ta_core = { path = "../stw-ta-core" }
+pyo3 = { version = "0.20", features = ["extension-module", "abi3-py38"] }
+pyo3-asyncio = { version = "0.20", features = ["tokio-runtime"] }
+tokio = { version = "1.35", features = ["full"] }
+parking_lot = "0.12"

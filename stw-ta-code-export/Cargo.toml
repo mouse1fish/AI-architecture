@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "stw-ta-core",
+    "stw-ta-python",
+    "stw-ta-gui",
+]
+resolver = "2"

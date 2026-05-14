@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STW-TA: 时空权重思维架构</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #eee;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            background: linear-gradient(90deg, #00d4ff, #7b2cbf);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #888;
+            font-size: 1.1em;
+        }
+        
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        @media (max-width: 900px) {
+            .main-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .panel {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 24px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .panel h2 {
+            font-size: 1.3em;
+            margin-bottom: 20px;
+            color: #00d4ff;
+        }
+        
+        .chat-container {
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .chat-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 10px;
+            background: rgba(0,0,0,0.2);
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .message {
+            padding: 12px 16px;
+            margin: 8px 0;
+            border-radius: 12px;
+            max-width: 85%;
+        }
+        
+        .message.user {
+            background: linear-gradient(135deg, #7b2cbf, #5a189a);
+            margin-left: auto;
+            text-align: right;
+        }
+        
+        .message.ai {
+            background: rgba(0,212,255,0.2);
+            border: 1px solid rgba(0,212,255,0.3);
+        }
+        
+        .chat-input-area {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .chat-input {
+            flex: 1;
+            padding: 14px 18px;
+            border: none;
+            border-radius: 25px;
+            background: rgba(255,255,255,0.1);
+            color: #fff;
+            font-size: 1em;
+            outline: none;
+        }
+        
+        .chat-input:focus {
+            background: rgba(255,255,255,0.15);
+        }
+        
+        .btn {
+            padding: 14px 28px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #00d4ff, #0099cc);
+            color: #000;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(0,212,255,0.4);
+        }
+        
+        .btn-secondary {
+            background: rgba(255,255,255,0.1);
+            color: #fff;
+        }
+        
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .stat-card {
+            background: rgba(0,0,0,0.2);
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #00d4ff;
+        }
+        
+        .stat-label {
+            color: #888;
+            margin-top: 5px;
+        }
+        
+        .three-d-container {
+            height: 300px;
+            background: rgba(0,0,0,0.3);
+            border-radius: 8px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .three-d-canvas {
+            width: 100%;
+            height: 100%;
+        }
+        
+        .input-group {
+            margin-bottom: 15px;
+        }
+        
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #888;
+        }
+        
+        .input-group input,
+        .input-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            background: rgba(0,0,0,0.2);
+            color: #fff;
+            font-size: 1em;
+        }
+        
+        .input-group textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+        
+        .file-upload {
+            border: 2px dashed rgba(255,255,255,0.2);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .file-upload:hover {
+            border-color: #00d4ff;
+            background: rgba(0,212,255,0.05);
+        }
+        
+        .file-upload input {
+            display: none;
+        }
+        
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 2px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            border-top-color: #00d4ff;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        .primitives-list {
+            max-height: 200px;
+            overflow-y: auto;
+        }
+        
+        .primitive-item {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            background: rgba(0,0,0,0.2);
+            border-radius: 8px;
+            margin-bottom: 8px;
+        }
+        
+        .primitive-color {
+            width: 30px;
+            height: 30px;
+            border-radius: 6px;
+            margin-right: 12px;
+        }
+        
+        .primitive-info {
+            flex: 1;
+        }
+        
+        .primitive-label {
+            font-weight: 600;
+        }
+        
+        .primitive-type {
+            font-size: 0.85em;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>STW-TA</h1>
+            <p class="subtitle">Spatio-temporal Weighted Thought Architecture</p>
+            <p class="subtitle">时空权重思维架构 - 多模态AI系统</p>
+        </header>
+        
+        <div class="main-grid">
+            <div class="panel">
+                <h2>💬 对话交互</h2>
+                <div class="chat-container">
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message ai">
+                            你好！我是STW-TA，一个具有永久记忆和多模态能力的AI系统。你可以：
+                            <br>• 与我对话，我会记住我们的交流
+                            <br>• 上传图片，我会提取3D模型
+                            <br>• 描述场景，我会生成3D世界
+                            <br>• 使用 /stats 查看系统状态
+                        </div>
+                    </div>
+                    <div class="chat-input-area">
+                        <input type="text" class="chat-input" id="chatInput" placeholder="输入消息..." onkeypress="if(event.key==='Enter')sendMessage()">
+                        <button class="btn btn-primary" onclick="sendMessage()">发送</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="panel">
+                <h2>📊 系统状态</h2>
+                <div class="stats-grid" id="statsGrid">
+                    <div class="stat-card">
+                        <div class="stat-value" id="statMemory">0</div>
+                        <div class="stat-label">记忆条目</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="statThoughts">0</div>
+                        <div class="stat-label">思维单元</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="statPending">0</div>
+                        <div class="stat-label">待处理任务</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="statRunning">0</div>
+                        <div class="stat-label">运行中任务</div>
+                    </div>
+                </div>
+                <button class="btn btn-secondary" style="width:100%; margin-top:20px" onclick="refreshStats()">刷新状态</button>
+            </div>
+            
+            <div class="panel">
+                <h2>🎨 文字生成3D</h2>
+                <div class="three-d-container">
+                    <canvas id="threeDCanvas" class="three-d-canvas"></canvas>
+                </div>
+                <div class="input-group">
+                    <label>描述场景（如：红色立方体 绿色球体 蓝色圆柱）</label>
+                    <textarea id="generateInput" placeholder="输入场景描述...">红色立方体 绿色球体 蓝色圆柱</textarea>
+                </div>
+                <button class="btn btn-primary" style="width:100%" onclick="generate3D()">生成3D场景</button>
+            </div>
+            
+            <div class="panel">
+                <h2>🖼️ 图片转3D</h2>
+                <div class="file-upload" onclick="document.getElementById('imageInput').click()">
+                    <input type="file" id="imageInput" accept="image/*" onchange="processImage(event)">
+                    <p>📁 点击上传图片</p>
+                    <p style="font-size:0.9em; color:#888">支持 JPG, PNG, WebP</p>
+                </div>
+                <div id="imageResult" style="margin-top:15px"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        const API_BASE = '';
+        
+        function addMessage(text, isUser) {
+            const container = document.getElementById('chatMessages');
+            const msg = document.createElement('div');
+            msg.className = 'message ' + (isUser ? 'user' : 'ai');
+            msg.innerHTML = text;
+            container.appendChild(msg);
+            container.scrollTop = container.scrollHeight;
+        }
+        
+        async function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const text = input.value.trim();
+            if (!text) return;
+            
+            addMessage(text, true);
+            input.value = '';
+            
+            try {
+                const res = await fetch(API_BASE + '/api/chat', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({message: text})
+                });
+                
+                const data = await res.json();
+                addMessage(data.response, false);
+                refreshStats();
+            } catch (e) {
+                addMessage('错误: ' + e.message, false);
+            }
+        }
+        
+        async function refreshStats() {
+            try {
+                const res = await fetch(API_BASE + '/api/stats');
+                const data = await res.json();
+                
+                document.getElementById('statMemory').textContent = data.total_memory_entries;
+                document.getElementById('statThoughts').textContent = data.total_thoughts;
+                document.getElementById('statPending').textContent = data.pending_tasks;
+                document.getElementById('statRunning').textContent = data.running_tasks;
+            } catch (e) {
+                console.error('Failed to fetch stats:', e);
+            }
+        }
+        
+        async function generate3D() {
+            const desc = document.getElementById('generateInput').value;
+            
+            try {
+                const res = await fetch(API_BASE + '/api/generate3d', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({description: desc})
+                });
+                
+                const data = await res.json();
+                renderScene(data.primitives);
+                addMessage(`已生成3D场景，包含 ${data.primitives.length} 个物体`, false);
+            } catch (e) {
+                addMessage('生成失败: ' + e.message, false);
+            }
+        }
+        
+        async function processImage(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            
+            const formData = new FormData();
+            formData.append('image', file);
+            
+            try {
+                const res = await fetch(API_BASE + '/api/image', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const data = await res.json();
+                renderScene(data.primitives);
+                
+                document.getElementById('imageResult').innerHTML = 
+                    `<p style="color:#00d4ff">✓ 已从图片提取 ${data.primitives.length} 个3D物体</p>`;
+            } catch (e) {
+                document.getElementById('imageResult').innerHTML = 
+                    `<p style="color:#ff6b6b">处理失败: ${e.message}</p>`;
+            }
+        }
+        
+        function renderScene(primitives) {
+            const canvas = document.getElementById('threeDCanvas');
+            const ctx = canvas.getContext('2d');
+            
+            canvas.width = canvas.offsetWidth;
+            canvas.height = canvas.offsetHeight;
+            
+            ctx.fillStyle = '#1a1a2e';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            
+            const centerX = canvas.width / 2;
+            const centerY = canvas.height / 2;
+            const scale = 30;
+            
+            primitives.forEach((p, i) => {
+                const x = centerX + p.position[0] * scale;
+                const y = centerY - p.position[1] * scale;
+                const size = Math.max(20, p.scale[0] * scale);
+                
+                ctx.fillStyle = `rgb(${p.color[0]}, ${p.color[1]}, ${p.color[2]})`;
+                
+                if (p.primitive_type === 'sphere') {
+                    ctx.beginPath();
+                    ctx.arc(x, y, size/2, 0, Math.PI * 2);
+                    ctx.fill();
+                } else if (p.primitive_type === 'cylinder') {
+                    ctx.fillRect(x - size/2, y - size, size, size * 2);
+                } else {
+                    ctx.fillRect(x - size/2, y - size/2, size, size);
+                }
+                
+                ctx.fillStyle = '#fff';
+                ctx.font = '12px sans-serif';
+                ctx.fillText(p.label, x - 20, y + size/2 + 15);
+            });
+        }
+        
+        refreshStats();
+        setInterval(refreshStats, 5000);
+    </script>
+</body>
+</html>

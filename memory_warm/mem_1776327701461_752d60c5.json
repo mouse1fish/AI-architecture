@@ -1,0 +1,17 @@
+{
+  "id": "mem_1776327701461_752d60c5",
+  "content": "AI: 处理完成",
+  "modality": "text",
+  "tags": [
+    "conversation"
+  ],
+  "weight": 0.034999999999999906,
+  "semantic_vector": [],
+  "metadata": {},
+  "created_at": "2026-04-16T16:21:41.461138",
+  "last_accessed": "2026-04-16T16:21:41.461138",
+  "access_count": 0,
+  "tier": "warm",
+  "parent_ids": [],
+  "child_ids": []
+}

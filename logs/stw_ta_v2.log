@@ -1,0 +1,560 @@
+2026-04-15 23:34:57,240 - STW-TA - INFO - ==================================================
+2026-04-15 23:34:57,241 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-04-15 23:34:57,241 - STW-TA - INFO - ==================================================
+2026-04-15 23:35:04,153 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-04-15 23:35:04,156 - STW-TA - INFO - [Memory] Loaded: hot=0 warm=0 cold=0 archive=0
+2026-04-15 23:35:04,156 - STW-TA - INFO - [L2] Memory store initialized
+2026-04-15 23:35:08,723 - STW-TA - INFO - [LLM] Loading tokenizer...
+2026-04-15 23:35:10,961 - STW-TA - INFO - [LLM] Loading model...
+2026-04-15 23:35:17,786 - STW-TA - INFO - [LLM] Model loaded on cpu
+2026-04-15 23:35:17,786 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-04-15 23:35:17,787 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-04-15 23:35:17,787 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-04-15 23:35:17,787 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-04-15 23:35:17,789 - STW-TA - INFO - [L5] Main thought initialized
+2026-04-15 23:35:17,790 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-04-15 23:35:17,791 - STW-TA - INFO - [Evolution] Survival driver started
+2026-04-15 23:35:17,791 - STW-TA - INFO - ==================================================
+2026-04-15 23:35:17,791 - STW-TA - INFO - STW-TA 2.0 Ready!
+2026-04-15 23:35:17,791 - STW-TA - INFO - ==================================================
+2026-04-15 23:35:34,414 - STW-TA - INFO - ==================================================
+2026-04-15 23:35:34,414 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-04-15 23:35:34,414 - STW-TA - INFO - ==================================================
+2026-04-15 23:35:37,716 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-04-15 23:35:37,719 - STW-TA - INFO - [Memory] Loaded: hot=0 warm=0 cold=0 archive=0
+2026-04-15 23:35:37,719 - STW-TA - INFO - [L2] Memory store initialized
+2026-04-15 23:35:40,880 - STW-TA - INFO - [LLM] Loading tokenizer...
+2026-04-15 23:35:43,275 - STW-TA - INFO - [LLM] Loading model...
+2026-04-15 23:40:17,805 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 ===
+2026-04-15 23:40:17,805 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 done ===
+2026-04-16 12:43:41,357 - STW-TA - INFO - ==================================================
+2026-04-16 12:43:41,357 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-04-16 12:43:41,357 - STW-TA - INFO - ==================================================
+2026-04-16 12:43:44,701 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-04-16 12:43:44,702 - STW-TA - INFO - [Memory] Loaded: hot=0 warm=0 cold=0 archive=0
+2026-04-16 12:43:44,702 - STW-TA - INFO - [L2] Memory store initialized
+2026-04-16 12:43:47,533 - STW-TA - INFO - [LLM] Loading tokenizer...
+2026-04-16 12:43:49,970 - STW-TA - INFO - [LLM] Loading model...
+2026-04-16 12:44:33,770 - STW-TA - INFO - [LLM] Model loaded on cpu
+2026-04-16 12:44:33,770 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-04-16 12:44:33,770 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-04-16 12:44:33,770 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-04-16 12:44:33,771 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-04-16 12:44:33,771 - STW-TA - INFO - [L5] Main thought initialized
+2026-04-16 12:44:33,771 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-04-16 12:44:33,772 - STW-TA - INFO - [Evolution] Survival driver started
+2026-04-16 12:44:33,772 - STW-TA - INFO - ==================================================
+2026-04-16 12:44:33,772 - STW-TA - INFO - STW-TA 2.0 Ready!
+2026-04-16 12:44:33,772 - STW-TA - INFO - ==================================================
+2026-04-16 12:49:33,777 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 ===
+2026-04-16 13:57:31,367 - STW-TA - INFO - ==================================================
+2026-04-16 13:57:31,386 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-04-16 13:57:31,386 - STW-TA - INFO - ==================================================
+2026-04-16 13:57:33,700 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-04-16 13:57:33,703 - STW-TA - INFO - [Memory] Loaded: hot=0 warm=0 cold=0 archive=0
+2026-04-16 13:57:33,703 - STW-TA - INFO - [L2] Memory store initialized
+2026-04-16 13:57:36,684 - STW-TA - INFO - [LLM] Loading tokenizer...
+2026-04-16 13:57:38,276 - STW-TA - INFO - [LLM] Loading model...
+2026-04-16 13:57:41,450 - STW-TA - INFO - [LLM] Model loaded on cpu
+2026-04-16 13:57:41,450 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-04-16 13:57:41,450 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-04-16 13:57:41,450 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-04-16 13:57:41,450 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-04-16 13:57:41,450 - STW-TA - INFO - [L5] Main thought initialized
+2026-04-16 13:57:41,450 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-04-16 13:57:41,451 - STW-TA - INFO - [Evolution] Survival driver started
+2026-04-16 13:57:41,451 - STW-TA - INFO - ==================================================
+2026-04-16 13:57:41,451 - STW-TA - INFO - STW-TA 2.0 Ready!
+2026-04-16 13:57:41,451 - STW-TA - INFO - ==================================================
+2026-04-16 13:57:58,359 - STW-TA - INFO - [MainThought] input: Processing input: 你好
+2026-04-16 14:00:02,714 - STW-TA - INFO - ==================================================
+2026-04-16 14:00:02,714 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-04-16 14:00:02,714 - STW-TA - INFO - ==================================================
+2026-04-16 14:00:04,223 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-04-16 14:00:04,223 - STW-TA - INFO - [Memory] Loaded: hot=0 warm=0 cold=0 archive=0
+2026-04-16 14:00:04,223 - STW-TA - INFO - [L2] Memory store initialized
+2026-04-16 14:00:05,359 - STW-TA - INFO - [LLM] Loading tokenizer...
+2026-04-16 14:00:06,295 - STW-TA - INFO - [LLM] Loading model...
+2026-04-16 14:00:08,093 - STW-TA - INFO - [LLM] Model loaded on cpu
+2026-04-16 14:00:08,093 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-04-16 14:00:08,093 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-04-16 14:00:08,093 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-04-16 14:00:08,093 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-04-16 14:00:08,093 - STW-TA - INFO - [L5] Main thought initialized
+2026-04-16 14:00:08,093 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-04-16 14:00:08,093 - STW-TA - INFO - [Evolution] Survival driver started
+2026-04-16 14:00:08,093 - STW-TA - INFO - ==================================================
+2026-04-16 14:00:08,093 - STW-TA - INFO - STW-TA 2.0 Ready!
+2026-04-16 14:00:08,093 - STW-TA - INFO - ==================================================
+2026-04-16 14:00:15,552 - STW-TA - INFO - [MainThought] input: Processing input: 你好
+2026-04-16 14:01:37,507 - STW-TA - INFO - [MainThought] input: Processing input: 你去搜搜网上关于猫的图片并建模
+2026-04-16 14:05:08,097 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 ===
+2026-04-16 14:05:12,898 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 done ===
+2026-04-16 14:10:12,911 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #2 ===
+2026-04-16 14:10:18,100 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #2 done ===
+2026-04-16 14:15:18,102 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #3 ===
+2026-04-16 14:15:23,286 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #3 done ===
+2026-04-16 14:20:23,296 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #4 ===
+2026-04-16 14:20:28,482 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #4 done ===
+2026-04-16 14:25:28,487 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #5 ===
+2026-04-16 14:25:33,674 - STW-TA - INFO - [MainThought] system: Weight calibration completed
+2026-04-16 14:25:33,674 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #5 done ===
+2026-04-16 14:30:33,683 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #6 ===
+2026-04-16 14:30:38,885 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #6 done ===
+2026-04-16 14:35:38,891 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #7 ===
+2026-04-16 14:35:44,079 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #7 done ===
+2026-04-16 14:40:44,094 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #8 ===
+2026-04-16 14:40:44,111 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #8 done ===
+2026-04-16 14:45:44,122 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #9 ===
+2026-04-16 14:45:49,313 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #9 done ===
+2026-04-16 14:50:49,320 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #10 ===
+2026-04-16 14:50:54,501 - STW-TA - INFO - [MainThought] system: Weight calibration completed
+2026-04-16 14:50:54,501 - STW-TA - INFO - [MainThought] reflection: Checking memory distribution across tiers
+2026-04-16 14:50:54,502 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #10 done ===
+2026-04-16 14:55:54,511 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #11 ===
+2026-04-16 14:55:59,687 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #11 done ===
+2026-04-16 15:00:59,702 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #12 ===
+2026-04-16 15:00:59,706 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #12 done ===
+2026-04-16 15:04:27,724 - STW-TA - INFO - ==================================================
+2026-04-16 15:04:27,724 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-04-16 15:04:27,724 - STW-TA - INFO - ==================================================
+2026-04-16 15:04:29,386 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-04-16 15:04:29,388 - STW-TA - INFO - [Memory] Loaded: hot=4 warm=0 cold=0 archive=0
+2026-04-16 15:04:29,388 - STW-TA - INFO - [L2] Memory store initialized
+2026-04-16 15:04:30,989 - STW-TA - INFO - [LLM] Loading tokenizer...
+2026-04-16 15:04:31,971 - STW-TA - INFO - [LLM] Loading model...
+2026-04-16 15:04:34,105 - STW-TA - INFO - [LLM] Model loaded on cpu
+2026-04-16 15:04:34,105 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-04-16 15:04:34,105 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-04-16 15:04:34,105 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-04-16 15:04:34,105 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-04-16 15:04:34,105 - STW-TA - INFO - [L5] Main thought initialized
+2026-04-16 15:04:34,106 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-04-16 15:04:34,106 - STW-TA - INFO - [Evolution] Survival driver started
+2026-04-16 15:04:34,106 - STW-TA - INFO - ==================================================
+2026-04-16 15:04:34,106 - STW-TA - INFO - STW-TA 2.0 Ready!
+2026-04-16 15:04:34,106 - STW-TA - INFO - ==================================================
+2026-04-16 16:19:21,807 - STW-TA - INFO - ==================================================
+2026-04-16 16:19:21,807 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-04-16 16:19:21,807 - STW-TA - INFO - ==================================================
+2026-04-16 16:19:23,688 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-04-16 16:19:23,772 - STW-TA - INFO - [Memory] Loaded: hot=4 warm=0 cold=0 archive=0
+2026-04-16 16:19:23,772 - STW-TA - INFO - [L2] Memory store initialized
+2026-04-16 16:19:25,757 - STW-TA - INFO - [LLM] Loading tokenizer...
+2026-04-16 16:19:27,215 - STW-TA - INFO - [LLM] Loading model...
+2026-04-16 16:19:29,691 - STW-TA - INFO - [LLM] Model loaded on cpu
+2026-04-16 16:19:29,691 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-04-16 16:19:29,692 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-04-16 16:19:29,692 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-04-16 16:19:29,692 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-04-16 16:19:29,692 - STW-TA - INFO - [L5] Main thought initialized
+2026-04-16 16:19:29,692 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-04-16 16:19:29,692 - STW-TA - INFO - [Evolution] Survival driver started
+2026-04-16 16:19:29,692 - STW-TA - INFO - ==================================================
+2026-04-16 16:19:29,692 - STW-TA - INFO - STW-TA 2.0 Ready!
+2026-04-16 16:19:29,693 - STW-TA - INFO - ==================================================
+2026-04-16 16:20:11,214 - STW-TA - INFO - [MainThought] input: Processing input: 跟我聊聊天
+2026-04-16 16:22:49,854 - STW-TA - INFO - [Scheduler] Stopped
+2026-05-01 23:24:51,350 - STW-TA - INFO - ==================================================
+2026-05-01 23:24:51,359 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-05-01 23:24:51,359 - STW-TA - INFO - ==================================================
+2026-05-01 23:24:56,241 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-05-01 23:24:56,321 - STW-TA - INFO - [Memory] Loaded: hot=6 warm=0 cold=0 archive=0
+2026-05-01 23:24:56,321 - STW-TA - INFO - [L2] Memory store initialized
+2026-05-01 23:24:59,471 - STW-TA - INFO - [LLM] Loading tokenizer...
+2026-05-01 23:25:01,229 - STW-TA - INFO - [LLM] Loading model...
+2026-05-01 23:25:07,093 - STW-TA - INFO - [LLM] Local model loaded on cpu, mode=local
+2026-05-01 23:25:07,093 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-05-01 23:25:07,093 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-05-01 23:25:07,093 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-05-01 23:25:07,094 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-05-01 23:25:07,094 - STW-TA - INFO - [L5] Main thought initialized
+2026-05-01 23:25:07,094 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-05-01 23:25:07,094 - STW-TA - INFO - [Evolution] Survival driver started
+2026-05-01 23:25:07,094 - STW-TA - INFO - ==================================================
+2026-05-01 23:25:07,094 - STW-TA - INFO - STW-TA 2.0 Ready!
+2026-05-01 23:25:07,095 - STW-TA - INFO - ==================================================
+2026-05-01 23:25:40,235 - STW-TA - INFO - [MainThought] input: Processing input: 你好，建造一个桌子
+2026-05-01 23:27:24,604 - STW-TA - INFO - [Chat] Main thought produced no response, using LLM directly
+2026-05-01 23:30:07,100 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 ===
+2026-05-01 23:30:07,298 - STW-TA - INFO - [Memory] Demoted 6 items from hot to warm
+2026-05-01 23:30:07,299 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 done ===
+2026-05-01 23:33:07,088 - STW-TA - INFO - [Scheduler] Stopped
+2026-05-01 23:56:06,705 - STW-TA - INFO - ==================================================
+2026-05-01 23:56:06,709 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-05-01 23:56:06,709 - STW-TA - INFO - ==================================================
+2026-05-01 23:56:08,237 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-05-01 23:56:08,348 - STW-TA - INFO - [Memory] Loaded: hot=2 warm=6 cold=0 archive=0
+2026-05-01 23:56:08,348 - STW-TA - INFO - [L2] Memory store initialized
+2026-05-01 23:56:08,348 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-05-01 23:56:08,351 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-05-01 23:56:08,351 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-05-01 23:56:08,372 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-05-01 23:56:08,372 - STW-TA - INFO - [L5] Main thought initialized
+2026-05-01 23:56:08,372 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-05-01 23:56:08,372 - STW-TA - INFO - [Evolution] Survival driver started
+2026-05-01 23:56:08,372 - STW-TA - INFO - ==================================================
+2026-05-01 23:56:08,372 - STW-TA - INFO - STW-TA 2.0 Ready! (LLM loading in background)
+2026-05-01 23:56:08,372 - STW-TA - INFO - [LLM] Loaded config: mode=local
+2026-05-01 23:56:08,372 - STW-TA - INFO - ==================================================
+2026-05-01 23:56:10,992 - STW-TA - INFO - [LLM] Loading Qwen3.5 processor...
+2026-05-01 23:56:12,474 - STW-TA - INFO - [LLM] Loading Qwen3.5 model (this may take a few minutes)...
+2026-05-01 23:59:58,560 - STW-TA - INFO - ==================================================
+2026-05-01 23:59:58,575 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-05-01 23:59:58,575 - STW-TA - INFO - ==================================================
+2026-05-02 00:00:00,232 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-05-02 00:00:00,358 - STW-TA - INFO - [Memory] Loaded: hot=2 warm=6 cold=0 archive=0
+2026-05-02 00:00:00,361 - STW-TA - INFO - [L2] Memory store initialized
+2026-05-02 00:00:00,365 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-05-02 00:00:00,370 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-05-02 00:00:00,374 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-05-02 00:00:00,377 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-05-02 00:00:00,379 - STW-TA - INFO - [L5] Main thought initialized
+2026-05-02 00:00:00,381 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-05-02 00:00:00,382 - STW-TA - INFO - [Evolution] Survival driver started
+2026-05-02 00:00:00,383 - STW-TA - INFO - ==================================================
+2026-05-02 00:00:00,384 - STW-TA - INFO - [LLM] Loaded config: mode=local
+2026-05-02 00:00:00,384 - STW-TA - INFO - STW-TA 2.0 Ready! (LLM loading in background)
+2026-05-02 00:00:00,384 - STW-TA - INFO - ==================================================
+2026-05-02 00:00:03,282 - STW-TA - INFO - [LLM] Loading Qwen3.5 processor...
+2026-05-02 00:00:04,823 - STW-TA - INFO - [LLM] Loading Qwen3.5 model (this may take a few minutes)...
+2026-05-02 14:18:58,756 - STW-TA - INFO - ==================================================
+2026-05-02 14:18:58,834 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-05-02 14:18:58,834 - STW-TA - INFO - ==================================================
+2026-05-02 14:19:00,499 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-05-02 14:19:00,895 - STW-TA - INFO - [Memory] Loaded: hot=2 warm=6 cold=0 archive=0
+2026-05-02 14:19:00,895 - STW-TA - INFO - [L2] Memory store initialized
+2026-05-02 14:19:00,896 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-05-02 14:19:00,896 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-05-02 14:19:00,896 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-05-02 14:19:00,896 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-05-02 14:19:00,896 - STW-TA - INFO - [L5] Main thought initialized
+2026-05-02 14:19:00,897 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-05-02 14:19:00,897 - STW-TA - INFO - [Evolution] Survival driver started
+2026-05-02 14:19:00,897 - STW-TA - INFO - ==================================================
+2026-05-02 14:19:00,897 - STW-TA - INFO - STW-TA 2.0 Ready! (LLM loading in background)
+2026-05-02 14:19:00,898 - STW-TA - INFO - ==================================================
+2026-05-02 14:19:00,898 - STW-TA - INFO - [LLM] Loaded config: mode=local
+2026-05-02 14:19:03,559 - STW-TA - INFO - [LLM] Loading Qwen3.5 tokenizer...
+2026-05-02 14:19:05,699 - STW-TA - INFO - [LLM] Loading Qwen3.5 model (this may take a few minutes)...
+2026-05-02 14:24:00,914 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 ===
+2026-05-02 14:27:37,502 - STW-TA - INFO - ==================================================
+2026-05-02 14:27:37,506 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-05-02 14:27:37,507 - STW-TA - INFO - ==================================================
+2026-05-02 14:27:39,030 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-05-02 14:27:39,213 - STW-TA - INFO - [Memory] Loaded: hot=2 warm=6 cold=0 archive=0
+2026-05-02 14:27:39,216 - STW-TA - INFO - [L2] Memory store initialized
+2026-05-02 14:27:39,219 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-05-02 14:27:39,221 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-05-02 14:27:39,224 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-05-02 14:27:39,226 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-05-02 14:27:39,226 - STW-TA - INFO - [L5] Main thought initialized
+2026-05-02 14:27:39,228 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-05-02 14:27:39,228 - STW-TA - INFO - [Evolution] Survival driver started
+2026-05-02 14:27:39,229 - STW-TA - INFO - ==================================================
+2026-05-02 14:27:39,229 - STW-TA - INFO - STW-TA 2.0 Ready! (LLM loading in background)
+2026-05-02 14:27:39,229 - STW-TA - INFO - [LLM] Loaded config: mode=local
+2026-05-02 14:27:39,229 - STW-TA - INFO - ==================================================
+2026-05-02 14:27:43,298 - STW-TA - INFO - [LLM] Loading Qwen3.5 processor... (device=cuda, dtype=torch.bfloat16)
+2026-05-02 14:27:44,861 - STW-TA - INFO - [LLM] Loading Qwen3.5 model (this may take a few minutes)...
+2026-05-02 14:30:13,132 - STW-TA - INFO - [LLM] Qwen3.5 model loaded on cuda, mode=local
+2026-05-02 14:31:27,837 - STW-TA - INFO - ==================================================
+2026-05-02 14:31:27,837 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-05-02 14:31:27,837 - STW-TA - INFO - ==================================================
+2026-05-02 14:31:29,289 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-05-02 14:31:29,293 - STW-TA - INFO - [Memory] Loaded: hot=2 warm=6 cold=0 archive=0
+2026-05-02 14:31:29,293 - STW-TA - INFO - [L2] Memory store initialized
+2026-05-02 14:31:29,293 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-05-02 14:31:29,293 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-05-02 14:31:29,293 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-05-02 14:31:29,293 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-05-02 14:31:29,293 - STW-TA - INFO - [L5] Main thought initialized
+2026-05-02 14:31:29,293 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-05-02 14:31:29,293 - STW-TA - INFO - [Evolution] Survival driver started
+2026-05-02 14:31:29,293 - STW-TA - INFO - ==================================================
+2026-05-02 14:31:29,294 - STW-TA - INFO - STW-TA 2.0 Ready! (LLM loading in background)
+2026-05-02 14:31:29,294 - STW-TA - INFO - ==================================================
+2026-05-02 14:31:29,294 - STW-TA - INFO - [LLM] Loaded config: mode=local
+2026-05-02 14:31:31,935 - STW-TA - INFO - [LLM] Loading Qwen3.5 processor... (device=cuda, dtype=torch.bfloat16)
+2026-05-02 14:31:32,845 - STW-TA - INFO - [LLM] Loading Qwen3.5 model (this may take a few minutes)...
+2026-05-02 14:31:35,016 - STW-TA - INFO - [LLM] Qwen3.5 model loaded on cuda, mode=local
+2026-05-02 14:32:37,341 - STW-TA - INFO - [MainThought] input: Processing input: 你好
+2026-05-02 14:32:37,501 - STW-TA - WARNING - Text encoding failed: Incorrect image source. Must be a valid URL starting with `http://` or `https://`, a valid path to an image file, or a base64 encoded string. Got 你好. Failed with cannot identify image file <_io.BytesIO object at 0x000001F37F471350>
+2026-05-02 14:32:37,699 - STW-TA - INFO - [Chat] Main thought produced no response, using LLM directly
+2026-05-02 14:32:37,706 - STW-TA - ERROR - [LLM] Local generation failed: Incorrect image source. Must be a valid URL starting with `http://` or `https://`, a valid path to an image file, or a base64 encoded string. Got <|im_start|>system
+你是STW-TA 2.0，一个具有仿生认知架构的智能助手。你可以进行多模态理解、3D建模和深度推理。请简洁回答。<|im_end|>
+<|im_start|>user
+你好<|im_end|>
+<|im_start|>user
+你好，建造一个桌子<|im_end|>
+<|im_start|>user
+你好<|im_end|>
+<|im_start|>assistant
+<think/>
+
+. Failed with Invalid base64-encoded string: number of data characters (97) cannot be 1 more than a multiple of 4
+2026-05-02 14:33:10,348 - STW-TA - INFO - ==================================================
+2026-05-02 14:33:10,348 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-05-02 14:33:10,348 - STW-TA - INFO - ==================================================
+2026-05-02 14:33:11,973 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-05-02 14:33:11,977 - STW-TA - INFO - [Memory] Loaded: hot=6 warm=6 cold=0 archive=0
+2026-05-02 14:33:11,977 - STW-TA - INFO - [L2] Memory store initialized
+2026-05-02 14:33:11,977 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-05-02 14:33:11,977 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-05-02 14:33:11,977 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-05-02 14:33:11,977 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-05-02 14:33:11,977 - STW-TA - INFO - [L5] Main thought initialized
+2026-05-02 14:33:11,978 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-05-02 14:33:11,978 - STW-TA - INFO - [Evolution] Survival driver started
+2026-05-02 14:33:11,978 - STW-TA - INFO - ==================================================
+2026-05-02 14:33:11,978 - STW-TA - INFO - STW-TA 2.0 Ready! (LLM loading in background)
+2026-05-02 14:33:11,978 - STW-TA - INFO - ==================================================
+2026-05-02 14:33:11,979 - STW-TA - INFO - [LLM] Loaded config: mode=local
+2026-05-02 14:33:14,978 - STW-TA - INFO - [LLM] Loading Qwen3.5 tokenizer... (device=cuda, dtype=torch.bfloat16)
+2026-05-02 14:33:15,899 - STW-TA - INFO - [LLM] Loading Qwen3.5 model (this may take a few minutes)...
+2026-05-02 14:33:18,200 - STW-TA - INFO - [LLM] Qwen3.5 model loaded on cuda, mode=local
+2026-05-02 14:38:11,982 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 ===
+2026-05-02 14:38:14,804 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 done ===
+2026-05-02 14:43:14,813 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #2 ===
+2026-05-02 14:43:15,033 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #2 done ===
+2026-05-02 14:48:15,042 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #3 ===
+2026-05-02 14:48:20,234 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #3 done ===
+2026-05-02 14:53:20,241 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #4 ===
+2026-05-02 14:53:20,273 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #4 done ===
+2026-05-02 14:58:20,279 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #5 ===
+2026-05-02 14:58:20,298 - STW-TA - INFO - [MainThought] system: Weight calibration completed
+2026-05-02 14:58:20,298 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #5 done ===
+2026-05-02 15:25:04,704 - STW-TA - INFO - ==================================================
+2026-05-02 15:25:04,705 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-05-02 15:25:04,705 - STW-TA - INFO - ==================================================
+2026-05-02 15:25:06,656 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-05-02 15:25:06,863 - STW-TA - INFO - [Memory] Loaded: hot=6 warm=6 cold=0 archive=0
+2026-05-02 15:25:06,882 - STW-TA - INFO - [L2] Memory store initialized
+2026-05-02 15:25:06,885 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-05-02 15:25:06,891 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-05-02 15:25:06,892 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-05-02 15:25:06,892 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-05-02 15:25:06,892 - STW-TA - INFO - [L5] Main thought initialized
+2026-05-02 15:25:06,892 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-05-02 15:25:06,894 - STW-TA - INFO - [Evolution] Survival driver started
+2026-05-02 15:25:06,895 - STW-TA - INFO - ==================================================
+2026-05-02 15:25:06,896 - STW-TA - INFO - [LLM] Loaded config: mode=local
+2026-05-02 15:25:06,896 - STW-TA - INFO - STW-TA 2.0 Ready! (LLM loading in background)
+2026-05-02 15:25:06,925 - STW-TA - INFO - ==================================================
+2026-05-02 15:25:11,135 - STW-TA - INFO - [LLM] Loading Qwen3.5 tokenizer... (cuda=True, dtype=torch.bfloat16)
+2026-05-02 15:25:13,109 - STW-TA - INFO - [LLM] Loading Qwen3.5 model (low_cpu_mem_usage, device_map=auto)...
+2026-05-02 15:26:31,422 - STW-TA - INFO - [LLM] Qwen3.5 model loaded on cuda:0, mode=local
+2026-05-02 15:29:21,343 - STW-TA - INFO - ==================================================
+2026-05-02 15:29:21,344 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-05-02 15:29:21,344 - STW-TA - INFO - ==================================================
+2026-05-02 15:29:23,183 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-05-02 15:29:23,327 - STW-TA - INFO - [Memory] Loaded: hot=6 warm=6 cold=0 archive=0
+2026-05-02 15:29:23,327 - STW-TA - INFO - [L2] Memory store initialized
+2026-05-02 15:29:23,327 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-05-02 15:29:23,328 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-05-02 15:29:23,328 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-05-02 15:29:23,328 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-05-02 15:29:23,328 - STW-TA - INFO - [L5] Main thought initialized
+2026-05-02 15:29:23,329 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-05-02 15:29:23,329 - STW-TA - INFO - [Evolution] Survival driver started
+2026-05-02 15:29:23,351 - STW-TA - INFO - ==================================================
+2026-05-02 15:29:23,351 - STW-TA - INFO - STW-TA 2.0 Ready! (LLM loading in background)
+2026-05-02 15:29:23,351 - STW-TA - INFO - [LLM] Loaded config: mode=local
+2026-05-02 15:29:23,351 - STW-TA - INFO - ==================================================
+2026-05-02 15:29:27,707 - STW-TA - INFO - [LLM] Loading Qwen3.5 tokenizer... (cuda=True, dtype=torch.bfloat16)
+2026-05-02 15:29:29,238 - STW-TA - INFO - [LLM] Loading Qwen3.5 model (low_cpu_mem_usage, device_map=auto)...
+2026-05-02 15:29:29,778 - STW-TA - ERROR - [LLM] Failed to load Qwen3.5: CUDA out of memory. Tried to allocate 4.12 GiB. GPU 0 has a total capacity of 8.00 GiB of which 6.89 GiB is free. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-05-02 15:29:29,779 - STW-TA - INFO - [LLM] Falling back to API mode...
+2026-05-02 15:29:29,800 - STW-TA - INFO - [LLM] API mode configured: base=http://localhost:11434/v1, model=qwen2.5
+2026-05-02 15:30:06,905 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 ===
+2026-05-02 15:30:06,934 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 done ===
+2026-05-02 15:33:06,894 - STW-TA - INFO - ==================================================
+2026-05-02 15:33:06,894 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-05-02 15:33:06,895 - STW-TA - INFO - ==================================================
+2026-05-02 15:33:08,401 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-05-02 15:33:08,406 - STW-TA - INFO - [Memory] Loaded: hot=6 warm=6 cold=0 archive=0
+2026-05-02 15:33:08,406 - STW-TA - INFO - [L2] Memory store initialized
+2026-05-02 15:33:08,406 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-05-02 15:33:08,406 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-05-02 15:33:08,406 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-05-02 15:33:08,406 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-05-02 15:33:08,406 - STW-TA - INFO - [L5] Main thought initialized
+2026-05-02 15:33:08,407 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-05-02 15:33:08,407 - STW-TA - INFO - [Evolution] Survival driver started
+2026-05-02 15:33:08,429 - STW-TA - INFO - ==================================================
+2026-05-02 15:33:08,429 - STW-TA - INFO - [LLM] Starting background load via subprocess...
+2026-05-02 15:33:08,430 - STW-TA - INFO - STW-TA 2.0 Ready! (LLM loading in background)
+2026-05-02 15:33:08,430 - STW-TA - INFO - ==================================================
+2026-05-02 15:33:10,089 - STW-TA - INFO - [LLM-Subprocess] [LLM-Loader] PyTorch 2.5.1+cu121
+2026-05-02 15:33:10,590 - STW-TA - INFO - [LLM-Subprocess] [LLM-Loader] CUDA: True
+2026-05-02 15:33:11,095 - STW-TA - INFO - [LLM-Subprocess] [LLM-Loader] GPU VRAM: 6.9GB free / 8.0GB total
+2026-05-02 15:33:13,031 - STW-TA - INFO - [LLM-Subprocess] [LLM-Loader] Transformers imported
+2026-05-02 15:33:13,545 - STW-TA - INFO - [LLM-Subprocess] [LLM-Loader] Loading tokenizer...
+2026-05-02 15:33:14,056 - STW-TA - INFO - [LLM-Subprocess] [LLM-Loader] Tokenizer loaded!
+2026-05-02 15:33:14,568 - STW-TA - INFO - [LLM-Subprocess] [LLM-Loader] Loading model (low_cpu_mem_usage, device_map=auto, dtype=torch.bfloat16)...
+2026-05-02 15:33:15,079 - STW-TA - INFO - [LLM-Subprocess] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+2026-05-02 15:33:37,536 - STW-TA - INFO - [LLM-Subprocess] [LLM-Loader] ERROR: CUDA out of memory. Tried to allocate 4.12 GiB. GPU 0 has a total capacity of 8.00 GiB of which 6.89 GiB is free. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-05-02 15:33:38,044 - STW-TA - INFO - [LLM-Subprocess] Traceback (most recent call last):
+2026-05-02 15:33:38,546 - STW-TA - ERROR - [LLM] Subprocess error: CUDA out of memory. Tried to allocate 4.12 GiB. GPU 0 has a total capacity of 8.00 GiB of which 6.89 GiB is free. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-05-02 15:33:38,546 - STW-TA - INFO - [LLM] Falling back to API mode...
+2026-05-02 15:33:38,546 - STW-TA - INFO - [LLM] API mode configured: base=http://localhost:11434/v1, model=qwen2.5
+2026-05-02 15:34:23,335 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 ===
+2026-05-02 15:34:23,632 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 done ===
+2026-05-02 15:35:06,940 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #2 ===
+2026-05-02 15:35:06,965 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #2 done ===
+2026-05-02 15:35:54,481 - STW-TA - INFO - ==================================================
+2026-05-02 15:35:54,481 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-05-02 15:35:54,481 - STW-TA - INFO - ==================================================
+2026-05-02 15:35:56,334 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-05-02 15:35:56,427 - STW-TA - INFO - [Memory] Loaded: hot=6 warm=6 cold=0 archive=0
+2026-05-02 15:35:56,427 - STW-TA - INFO - [L2] Memory store initialized
+2026-05-02 15:35:56,428 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-05-02 15:35:56,428 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-05-02 15:35:56,428 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-05-02 15:35:56,428 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-05-02 15:35:56,428 - STW-TA - INFO - [L5] Main thought initialized
+2026-05-02 15:35:56,429 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-05-02 15:35:56,429 - STW-TA - INFO - [Evolution] Survival driver started
+2026-05-02 15:35:56,451 - STW-TA - INFO - ==================================================
+2026-05-02 15:35:56,451 - STW-TA - INFO - [LLM] Starting background load via subprocess...
+2026-05-02 15:35:56,451 - STW-TA - INFO - STW-TA 2.0 Ready! (LLM loading in background)
+2026-05-02 15:35:56,452 - STW-TA - INFO - ==================================================
+2026-05-02 15:35:58,021 - STW-TA - INFO - [LLM-Subprocess] [LLM-Loader] PyTorch 2.5.1+cu121
+2026-05-02 15:35:58,522 - STW-TA - INFO - [LLM-Subprocess] [LLM-Loader] CUDA: True
+2026-05-02 15:35:59,025 - STW-TA - INFO - [LLM-Subprocess] [LLM-Loader] GPU VRAM: 6.9GB free / 8.0GB total
+2026-05-02 15:36:19,019 - STW-TA - INFO - [LLM-Subprocess] [LLM-Loader] ERROR: DLL load failed while importing _interpolative: ҳ���ļ�̫С���޷���ɲ�����
+2026-05-02 15:36:24,129 - STW-TA - INFO - [LLM-Subprocess] Traceback (most recent call last):
+2026-05-02 15:36:24,633 - STW-TA - ERROR - [LLM] Subprocess error: DLL load failed while importing _interpolative: 页面文件太小，无法完成操作。
+2026-05-02 15:36:24,633 - STW-TA - INFO - [LLM] Falling back to API mode...
+2026-05-02 15:36:24,634 - STW-TA - INFO - [LLM] API mode configured: base=http://localhost:11434/v1, model=qwen2.5
+2026-05-02 15:38:08,413 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 ===
+2026-05-02 15:38:08,481 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 done ===
+2026-05-02 15:39:18,902 - STW-TA - INFO - [Scheduler] Stopped
+2026-05-02 15:39:23,649 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #2 ===
+2026-05-02 15:39:23,664 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #2 done ===
+2026-05-02 15:40:56,437 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 ===
+2026-05-02 15:40:56,452 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #1 done ===
+2026-05-02 15:43:08,492 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #2 ===
+2026-05-02 15:43:08,508 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #2 done ===
+2026-05-02 15:44:23,671 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #3 ===
+2026-05-02 15:44:23,695 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #3 done ===
+2026-05-02 15:45:56,458 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #2 ===
+2026-05-02 15:46:01,648 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #2 done ===
+2026-05-02 15:48:08,523 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #3 ===
+2026-05-02 15:49:23,699 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #4 ===
+2026-05-02 15:49:43,971 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #4 done ===
+2026-05-02 15:49:44,515 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #3 done ===
+2026-05-02 15:51:01,659 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #3 ===
+2026-05-02 15:51:45,768 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #3 done ===
+2026-05-02 15:54:43,980 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #5 ===
+2026-05-02 15:54:43,998 - STW-TA - INFO - [MainThought] system: Weight calibration completed
+2026-05-02 15:54:43,998 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #5 done ===
+2026-05-02 15:54:44,519 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #4 ===
+2026-05-02 15:54:44,531 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #4 done ===
+2026-05-02 15:56:45,774 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #4 ===
+2026-05-02 15:56:45,789 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #4 done ===
+2026-05-02 15:59:44,009 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #6 ===
+2026-05-02 15:59:44,026 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #6 done ===
+2026-05-02 15:59:44,532 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #5 ===
+2026-05-02 15:59:44,544 - STW-TA - INFO - [MainThought] system: Weight calibration completed
+2026-05-02 15:59:44,545 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #5 done ===
+2026-05-02 16:01:45,796 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #5 ===
+2026-05-02 16:01:51,003 - STW-TA - INFO - [MainThought] system: Weight calibration completed
+2026-05-02 16:01:51,003 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #5 done ===
+2026-05-02 16:04:44,030 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #7 ===
+2026-05-02 16:04:44,046 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #7 done ===
+2026-05-02 16:04:44,556 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #6 ===
+2026-05-02 16:04:44,568 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #6 done ===
+2026-05-02 16:06:51,004 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #6 ===
+2026-05-02 16:06:51,021 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #6 done ===
+2026-05-02 16:09:44,055 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #8 ===
+2026-05-02 16:09:44,081 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #8 done ===
+2026-05-02 16:09:44,569 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #7 ===
+2026-05-02 16:09:44,581 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #7 done ===
+2026-05-02 16:11:51,021 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #7 ===
+2026-05-02 16:11:51,035 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #7 done ===
+2026-05-02 16:12:24,174 - STW-TA - INFO - [Scheduler] Stopped
+2026-05-02 16:14:44,582 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #8 ===
+2026-05-02 16:14:44,607 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #8 done ===
+2026-05-02 16:16:51,049 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #8 ===
+2026-05-02 16:16:51,079 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #8 done ===
+2026-05-02 16:19:44,612 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #9 ===
+2026-05-02 16:19:44,638 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #9 done ===
+2026-05-02 16:21:51,092 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #9 ===
+2026-05-02 16:21:51,117 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #9 done ===
+2026-05-02 16:24:44,646 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #10 ===
+2026-05-02 16:24:49,534 - STW-TA - INFO - [MainThought] system: Weight calibration completed
+2026-05-02 16:24:49,537 - STW-TA - INFO - [MainThought] reflection: Assessing semantic space coverage
+2026-05-02 16:24:49,537 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #10 done ===
+2026-05-02 16:26:51,127 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #10 ===
+2026-05-02 16:26:51,150 - STW-TA - INFO - [MainThought] system: Weight calibration completed
+2026-05-02 16:26:51,151 - STW-TA - INFO - [MainThought] reflection: Reviewing recent interaction patterns for optimization
+2026-05-02 16:26:51,152 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #10 done ===
+2026-05-02 16:29:49,550 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #11 ===
+2026-05-02 16:29:49,584 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #11 done ===
+2026-05-02 16:31:51,165 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #11 ===
+2026-05-02 16:31:55,895 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #11 done ===
+2026-05-02 16:34:49,598 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #12 ===
+2026-05-02 16:34:49,633 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #12 done ===
+2026-05-02 16:36:55,899 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #12 ===
+2026-05-02 16:36:55,922 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #12 done ===
+2026-05-02 16:39:49,644 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #13 ===
+2026-05-02 16:39:49,679 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #13 done ===
+2026-05-02 16:41:55,924 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #13 ===
+2026-05-02 16:41:55,954 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #13 done ===
+2026-05-02 16:44:49,690 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #14 ===
+2026-05-02 16:44:49,740 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #14 done ===
+2026-05-02 16:46:55,958 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #14 ===
+2026-05-02 16:47:00,135 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #14 done ===
+2026-05-02 16:49:49,753 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #15 ===
+2026-05-02 16:49:49,780 - STW-TA - INFO - [MainThought] system: Weight calibration completed
+2026-05-02 16:49:49,782 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #15 done ===
+2026-05-02 16:52:00,140 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #15 ===
+2026-05-02 16:52:00,165 - STW-TA - INFO - [MainThought] system: Weight calibration completed
+2026-05-02 16:52:00,165 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #15 done ===
+2026-05-02 16:54:49,786 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #16 ===
+2026-05-02 16:54:49,803 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #16 done ===
+2026-05-02 16:57:00,177 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #16 ===
+2026-05-02 16:57:00,207 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #16 done ===
+2026-05-02 16:59:49,820 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #17 ===
+2026-05-02 16:59:49,835 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #17 done ===
+2026-05-02 17:02:00,211 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #17 ===
+2026-05-02 17:02:00,262 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #17 done ===
+2026-05-02 17:04:49,845 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #18 ===
+2026-05-02 17:04:49,861 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #18 done ===
+2026-05-02 17:07:00,271 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #18 ===
+2026-05-02 17:07:00,961 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #18 done ===
+2026-05-02 17:09:49,872 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #19 ===
+2026-05-02 17:09:49,896 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #19 done ===
+2026-05-02 17:12:00,971 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #19 ===
+2026-05-02 17:12:01,003 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #19 done ===
+2026-05-02 17:14:49,898 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #20 ===
+2026-05-02 17:14:50,311 - STW-TA - INFO - [MainThought] system: Weight calibration completed
+2026-05-02 17:14:50,312 - STW-TA - INFO - [MainThought] reflection: Reviewing recent interaction patterns for optimization
+2026-05-02 17:14:50,315 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #20 done ===
+2026-05-02 17:17:01,009 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #20 ===
+2026-05-02 17:17:01,032 - STW-TA - INFO - [MainThought] system: Weight calibration completed
+2026-05-02 17:17:01,032 - STW-TA - INFO - [MainThought] reflection: Assessing semantic space coverage
+2026-05-02 17:17:01,033 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #20 done ===
+2026-05-02 17:19:50,329 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #21 ===
+2026-05-02 17:19:50,664 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #21 done ===
+2026-05-02 17:22:01,047 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #21 ===
+2026-05-02 17:22:06,238 - STW-TA - INFO - [MainThought] heartbeat: === Heartbeat #21 done ===
+2026-05-03 15:47:14,162 - STW-TA - INFO - ==================================================
+2026-05-03 15:47:14,264 - STW-TA - INFO - STW-TA 2.0 Initializing...
+2026-05-03 15:47:14,264 - STW-TA - INFO - ==================================================
+2026-05-03 15:47:15,823 - STW-TA - INFO - [L1] Base layer: device=cpu precision=0
+2026-05-03 15:47:16,138 - STW-TA - INFO - [Memory] Loaded: hot=6 warm=6 cold=0 archive=0
+2026-05-03 15:47:16,138 - STW-TA - INFO - [L2] Memory store initialized
+2026-05-03 15:47:16,138 - STW-TA - INFO - [L3] Mini-thoughts: ['language', 'asvg_visual', 'ls3d_gaussian', 'spatiotemporal_memory', 'tool_call']
+2026-05-03 15:47:16,139 - STW-TA - INFO - [Scheduler] Started with 2 workers
+2026-05-03 15:47:16,140 - STW-TA - INFO - [L4] Scheduler started with 2 workers
+2026-05-03 15:47:16,141 - STW-TA - INFO - [UMSS] Unified Semantic Space initialized (dim=1536)
+2026-05-03 15:47:16,141 - STW-TA - INFO - [L5] Main thought initialized
+2026-05-03 15:47:16,142 - STW-TA - INFO - [Evolution] Started with interval 300s
+2026-05-03 15:47:16,144 - STW-TA - INFO - [Evolution] Survival driver started
+2026-05-03 15:47:16,145 - STW-TA - INFO - [LLM] API mode: base=http://localhost:8080/v1, model=local
+2026-05-03 15:47:16,145 - STW-TA - INFO - ==================================================
+2026-05-03 15:47:16,145 - STW-TA - INFO - [LLM] Using STW-LLM Server API (http://localhost:8080)
+2026-05-03 15:47:16,145 - STW-TA - INFO - STW-TA 2.0 Ready! (LLM loading in background)
+2026-05-03 15:47:16,145 - STW-TA - INFO - ==================================================

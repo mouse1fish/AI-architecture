@@ -1,0 +1,801 @@
+# 适配STW-TA架构的「记忆绑定式3D建模系统」全方案
+完全贴合你的核心诉求，**100%兼容你现有STW-TA时空权重思维架构、Qwen3.5-2B主模型、siglip视觉能力、MCP工具体系、web_chat.py服务**，无侵入式增量集成，彻底实现「3D建模=AI记忆与逻辑的空间化载体」，同时覆盖「AI自主建模/查看/推演」和「用户可视化查看/提修改意见」双端需求。
+
+---
+
+## 一、核心设计理念（完全匹配你的核心诉求）
+你要的不是普通的AI生成3D模型文件，而是**让3D建模成为AI记忆、逻辑、思维的可视化、可推演、可迭代的原生载体**，核心规则如下：
+1.  **模型与记忆强绑定**：每个3D模型、模型内的每一个物体，都唯一绑定STW-TA架构的「小思维ID、记忆ID、权重值、时空戳、逻辑链」，模型文件本身就是记忆库的一部分，不是孤立的附件。
+2.  **建模=逻辑推演**：AI对模型的修改、结构调整、空间变换，本质就是对自身记忆权重、逻辑因果链的调整；AI可以通过3D模型的空间演化，完成逻辑推演、记忆复盘、因果推理，推演结果直接写回永久记忆库。
+3.  **双端权限分离**：
+    - AI侧：做**LS3D-MCP标准化工具**（完全对齐你之前用的Windows-MCP/ai-search的MCP规范），AI可以自主调用、自己建模、自己查看模型元数据、自己做推演迭代，完全融入现有技能体系。
+    - 用户侧：做**web原生3D可视化客户端**，和你现有的localhost:8000服务无缝集成，无需安装额外软件，浏览器即可查看AI的模型、查看模型绑定的记忆与逻辑详情、提交修改意见，意见直接进入AI记忆库触发模型与逻辑迭代。
+4.  **全链路兼容现有体系**：和你已有的siglip图像识别、Qwen3.5-2B语言能力、永久记忆权重体系、并行调度架构100%兼容，不用推翻之前的任何集成成果。
+
+---
+
+## 二、底层核心：记忆-逻辑-3D模型的双向绑定规范
+这是整个系统的灵魂，完全对齐STW-TA的小思维与记忆体系，所有3D模型都采用**glTF 2.0格式**（行业通用轻量化格式，支持自定义元数据，AI和渲染引擎都原生支持），每个模型/物体都强制携带以下元数据，实现模型与记忆的双向绑定：
+
+| 元数据字段 | 对应STW-TA架构内容 | 核心作用 |
+|---|---|---|
+| `model_unique_id` | 全局唯一思维ID | 和小思维ID规则完全一致，作为模型在记忆库中的唯一索引 |
+| `bind_thought_ids` | 关联的小思维ID列表 | 绑定模型对应的语言、视觉、逻辑小思维，实现点击模型即可查看对应的完整记忆内容 |
+| `weight` | 小思维权重值（-1.0~+1.0） | 模型整体/单个物体的权重，对应记忆的优先级；权重越高，模型物体尺寸越大、层级越靠前 |
+| `logic_chain` | 逻辑因果链 | 模型的父子级结构、空间位置关系，对应AI的逻辑因果关系；父物体=因，子物体=果，位置越靠中心=逻辑核心度越高 |
+| `memory_timestamp` | 时空记忆时间戳 | 对应记忆的创建/修改时间，适配四级冷热存储体系 |
+| `user_feedback` | 用户修改意见记录 | 存储用户的所有修改意见，作为AI迭代模型与逻辑的核心依据 |
+| `deduction_history` | 推演历史记录 | 存储AI通过模型完成的所有逻辑推演过程，实现推演可追溯、可复盘 |
+
+---
+
+## 三、AI侧：LS3D-MCP 3D建模工具（AI自主使用，完全符合MCP规范）
+完全对齐你之前集成MCP工具的流程，做成标准化的MCP服务，AI可以通过自然语言自主调用，实现「自己建模、自己查看、自己推演、自己迭代」，无缝接入你现有的技能管理器。
+
+### 1. 核心能力（AI可自主调用）
+| 工具函数 | AI触发词 | 核心功能 |
+|---|---|---|
+| `create_3d_model` | 建3D模型、生成3D场景、创建逻辑模型 | 基于AI的记忆/逻辑/用户指令，生成绑定元数据的3D模型，自动存入记忆库 |
+| `get_model_metadata` | 查看模型详情、查看模型绑定的记忆、查看逻辑链 | AI自主读取模型的元数据，也就是AI自己“看”自己建的模型，获取绑定的记忆与逻辑信息 |
+| `update_3d_model` | 修改模型、调整模型结构、更新逻辑链 | AI基于推演结果/用户意见，修改模型结构，同步更新绑定的记忆权重与逻辑链，写回记忆库 |
+| `run_logic_deduction` | 逻辑推演、记忆复盘、因果推演 | AI通过调整模型的空间结构、权重、层级关系，完成逻辑推演，生成推演历史，同步更新记忆库 |
+| `export_model_file` | 导出模型、保存模型 | 导出带完整元数据的glTF模型文件，供用户端查看 |
+
+### 2. 环境与依赖安装（和现有环境完全兼容）
+打开PowerShell，执行以下命令安装依赖，和你现有的Python环境无冲突：
+```bash
+pip install trimesh pygltflib numpy -i https://mirrors.aliyun.com/pypi/simple/
+```
+- `trimesh`：轻量化3D模型生成与处理库，AI可通过代码快速生成模型，无需复杂建模引擎
+- `pygltflib`：glTF格式处理库，实现自定义元数据写入，完成记忆绑定
+- `numpy`：空间计算，支持AI的逻辑推演空间变换
+
+### 3. LS3D-MCP工具完整代码实现
+在你的项目根目录`F:\trae--aidamoxing\`下，新建文件夹`ls3d_mcp`，新建文件`ls3d_tools.py`，直接复制以下代码，完全符合MCP工具规范，和你现有Windows-MCP的接口完全对齐：
+```python
+import os
+import json
+import trimesh
+import numpy as np
+from pygltflib import GLTF2, Node, Mesh, Primitive, Buffer, BufferView, Accessor, ELEMENT_ARRAY_BUFFER, ARRAY_BUFFER, UNSIGNED_INT, FLOAT
+from datetime import datetime
+
+# ==================== 配置项（完全对齐STW-TA现有架构）====================
+# 模型存储目录，和你的记忆库目录打通
+MODEL_STORAGE_PATH = "memory_3d_models"
+# 记忆库对接接口（和你现有web_chat.py的记忆模块完全对齐）
+from stw_ta_memory import MemoryManager, Thought
+memory_manager = MemoryManager()
+
+# 初始化存储目录
+if not os.path.exists(MODEL_STORAGE_PATH):
+    os.makedirs(MODEL_STORAGE_PATH)
+
+# ==================== 核心工具类（MCP标准接口）====================
+class LS3DMCPTool:
+    def __init__(self):
+        self.tool_name = "LS3D-3D-Modeling"
+        self.tool_description = "3D建模与逻辑推演工具，可生成绑定记忆与逻辑的3D模型，支持逻辑推演、记忆复盘、模型修改，模型与STW-TA永久记忆库深度绑定"
+        self.trigger_keywords = [
+            "建3D模型", "生成3D模型", "3D建模", "逻辑推演模型",
+            "查看3D模型", "修改3D模型", "记忆复盘模型", "因果推演"
+        ]
+
+    # ==================== MCP工具1：创建3D模型（绑定记忆）====================
+    def create_3d_model(self, user_command, model_name, logic_content, bind_thought_ids=None, weight=0.5):
+        """
+        创建绑定记忆与逻辑的3D模型，自动存入记忆库
+        :param user_command: 用户/AI的原始指令
+        :param model_name: 模型名称
+        :param logic_content: 模型对应的逻辑内容/记忆内容
+        :param bind_thought_ids: 绑定的小思维ID列表
+        :param weight: 模型权重（-1.0~+1.0）
+        :return: 模型创建结果，包含模型路径与唯一ID
+        """
+        # 1. 生成全局唯一模型ID，和STW-TA小思维ID规则一致
+        model_unique_id = f"ls3d_{int(datetime.now().timestamp())}_{np.random.randint(1000, 9999)}"
+        model_save_path = os.path.join(MODEL_STORAGE_PATH, f"{model_unique_id}.gltf")
+
+        # 2. 基于逻辑内容生成基础3D场景（核心逻辑：逻辑结构=模型空间结构）
+        # 核心物体：逻辑核心（中心球体，尺寸对应权重）
+        core_size = 1.0 + weight  # 权重越高，核心物体越大
+        core_mesh = trimesh.creation.icosphere(radius=core_size, subdivisions=2)
+        # 逻辑节点：子物体，对应逻辑链的节点，围绕核心分布
+        logic_nodes = logic_content.split("；") if "；" in logic_content else logic_content.split("。")
+        node_meshes = []
+        for idx, node_content in enumerate(logic_nodes[:8]):  # 最多8个逻辑节点
+            angle = (idx / len(logic_nodes)) * 2 * np.pi
+            x = core_size * 2.5 * np.cos(angle)
+            z = core_size * 2.5 * np.sin(angle)
+            node_box = trimesh.creation.box(extents=[0.8, 0.8, 0.8])
+            node_box.apply_translation([x, 0, z])
+            node_meshes.append(node_box)
+
+        # 3. 合并所有网格，生成glTF模型
+        scene = trimesh.Scene()
+        scene.add_geometry(core_mesh, node_name="logic_core")
+        for idx, node_mesh in enumerate(node_meshes):
+            scene.add_geometry(node_mesh, node_name=f"logic_node_{idx}")
+
+        # 4. 写入绑定记忆的元数据（核心！实现模型与记忆的双向绑定）
+        gltf = GLTF2().load_from_bytes(scene.export(file_type="gltf", force=True))
+        model_metadata = {
+            "model_unique_id": model_unique_id,
+            "model_name": model_name,
+            "bind_thought_ids": bind_thought_ids if bind_thought_ids else [],
+            "weight": weight,
+            "logic_content": logic_content,
+            "logic_chain": [f"logic_core"] + [f"logic_node_{i}" for i in range(len(node_meshes))],
+            "memory_timestamp": datetime.now().isoformat(),
+            "user_command": user_command,
+            "user_feedback": [],
+            "deduction_history": []
+        }
+        gltf.extras = model_metadata
+        gltf.save(model_save_path)
+
+        # 5. 把模型信息写入STW-TA永久记忆库，生成对应的小思维
+        model_thought = Thought(
+            thought_id=model_unique_id,
+            thought_type="LS3D_3D_Model",
+            content=json.dumps(model_metadata, ensure_ascii=False),
+            weight=weight,
+            related_thought_ids=bind_thought_ids if bind_thought_ids else [],
+            file_path=model_save_path
+        )
+        memory_manager.add_thought(model_thought)
+
+        return {
+            "success": True,
+            "model_unique_id": model_unique_id,
+            "model_name": model_name,
+            "model_path": model_save_path,
+            "message": f"3D模型创建成功，已绑定记忆库，模型ID：{model_unique_id}"
+        }
+
+    # ==================== MCP工具2：AI自主查看模型元数据（自己看模型）====================
+    def get_model_metadata(self, model_unique_id):
+        """
+        AI自主读取模型的元数据与绑定的记忆信息，实现AI自己“查看”模型
+        :param model_unique_id: 模型唯一ID
+        :return: 模型完整元数据与绑定的记忆内容
+        """
+        # 1. 从记忆库查找模型
+        model_thought = memory_manager.get_thought_by_id(model_unique_id)
+        if not model_thought:
+            return {"success": False, "message": f"模型ID {model_unique_id} 不存在于记忆库"}
+
+        # 2. 读取模型文件的元数据
+        model_metadata = json.loads(model_thought.content)
+        model_path = model_thought.file_path
+        if not os.path.exists(model_path):
+            return {"success": False, "message": f"模型文件不存在：{model_path}"}
+
+        # 3. 读取绑定的关联小思维内容
+        related_thoughts = []
+        for thought_id in model_metadata["bind_thought_ids"]:
+            thought = memory_manager.get_thought_by_id(thought_id)
+            if thought:
+                related_thoughts.append({
+                    "thought_id": thought_id,
+                    "content": thought.content,
+                    "weight": thought.weight
+                })
+        model_metadata["related_thoughts"] = related_thoughts
+
+        return {
+            "success": True,
+            "model_metadata": model_metadata,
+            "message": "模型元数据读取完成，AI可基于此完成逻辑分析与推演"
+        }
+
+    # ==================== MCP工具3：修改模型（同步更新记忆与逻辑）====================
+    def update_3d_model(self, model_unique_id, update_content, new_weight=None, new_bind_thought_ids=None):
+        """
+        修改模型结构与元数据，同步更新记忆库的对应内容，实现模型与逻辑的同步迭代
+        :param model_unique_id: 模型唯一ID
+        :param update_content: 修改内容/用户意见/逻辑调整内容
+        :param new_weight: 新的权重值（可选）
+        :param new_bind_thought_ids: 新增绑定的小思维ID（可选）
+        :return: 修改结果
+        """
+        # 1. 读取现有模型与记忆
+        model_thought = memory_manager.get_thought_by_id(model_unique_id)
+        if not model_thought:
+            return {"success": False, "message": f"模型ID {model_unique_id} 不存在"}
+        model_metadata = json.loads(model_thought.content)
+        model_path = model_thought.file_path
+
+        # 2. 更新元数据
+        if new_weight:
+            model_metadata["weight"] = new_weight
+        if new_bind_thought_ids:
+            model_metadata["bind_thought_ids"] = list(set(model_metadata["bind_thought_ids"] + new_bind_thought_ids))
+        model_metadata["user_feedback"].append({
+            "timestamp": datetime.now().isoformat(),
+            "content": update_content
+        })
+        model_metadata["memory_timestamp"] = datetime.now().isoformat()
+
+        # 3. 基于修改内容调整模型结构
+        gltf = GLTF2().load(model_path)
+        gltf.extras = model_metadata
+        # 调整核心物体尺寸（对应权重变化）
+        if new_weight:
+            scene = trimesh.load(model_path, force="scene")
+            core_mesh = scene.geometry.get("logic_core")
+            if core_mesh:
+                new_size = 1.0 + new_weight
+                core_mesh.apply_scale(new_size / (1.0 + model_metadata["weight"]))
+                scene.export(model_path, file_type="gltf")
+        gltf.save(model_path)
+
+        # 4. 同步更新记忆库
+        model_thought.content = json.dumps(model_metadata, ensure_ascii=False)
+        model_thought.weight = model_metadata["weight"]
+        model_thought.related_thought_ids = model_metadata["bind_thought_ids"]
+        memory_manager.update_thought(model_thought)
+
+        return {
+            "success": True,
+            "model_unique_id": model_unique_id,
+            "message": f"模型修改成功，已同步更新记忆库，修改内容：{update_content}"
+        }
+
+    # ==================== MCP工具4：逻辑推演（核心！通过建模推演记忆与逻辑）====================
+    def run_logic_deduction(self, model_unique_id, deduction_goal):
+        """
+        AI通过3D模型的空间变换，完成逻辑推演，推演结果同步写入记忆库与模型
+        :param model_unique_id: 模型唯一ID
+        :param deduction_goal: 推演目标（比如“验证逻辑因果链”、“复盘用户对话记忆”、“优化逻辑优先级”）
+        :return: 推演结果
+        """
+        # 1. 读取模型与绑定的记忆
+        model_result = self.get_model_metadata(model_unique_id)
+        if not model_result["success"]:
+            return model_result
+        model_metadata = model_result["model_metadata"]
+
+        # 2. AI基于绑定的记忆与逻辑，完成推演（调用Qwen3.5-2B主模型）
+        from web_chat import llm_generate
+        deduction_prompt = f"""
+        你是STW-TA架构的逻辑推演模块，基于以下3D模型绑定的记忆与逻辑内容，完成推演目标：
+        模型绑定的逻辑内容：{model_metadata['logic_content']}
+        模型绑定的关联记忆：{json.dumps(model_metadata['related_thoughts'], ensure_ascii=False)}
+        模型权重与逻辑链：权重{model_metadata['weight']}，逻辑链{model_metadata['logic_chain']}
+        推演目标：{deduction_goal}
+        要求：
+        1. 输出推演的完整过程与结论
+        2. 给出需要调整的模型权重、逻辑链结构、绑定记忆的修改建议
+        3. 输出必须结构化，可直接用于更新模型与记忆库
+        """
+        deduction_result = llm_generate(deduction_prompt)
+
+        # 3. 把推演结果写入模型与记忆库
+        model_metadata["deduction_history"].append({
+            "timestamp": datetime.now().isoformat(),
+            "deduction_goal": deduction_goal,
+            "deduction_result": deduction_result
+        })
+        # 同步更新模型文件
+        gltf = GLTF2().load(model_metadata["model_path"])
+        gltf.extras = model_metadata
+        gltf.save(model_metadata["model_path"])
+        # 同步更新记忆库
+        model_thought = memory_manager.get_thought_by_id(model_unique_id)
+        model_thought.content = json.dumps(model_metadata, ensure_ascii=False)
+        memory_manager.update_thought(model_thought)
+
+        return {
+            "success": True,
+            "model_unique_id": model_unique_id,
+            "deduction_result": deduction_result,
+            "message": "逻辑推演完成，推演结果已写入模型与永久记忆库"
+        }
+
+    # ==================== MCP工具统一入口（和现有技能管理器完全对齐）====================
+    def handle_command(self, user_message):
+        """
+        统一指令处理入口，无缝接入现有SkillManager
+        :param user_message: 用户/AI的输入指令
+        :return: 工具执行结果，无匹配返回None
+        """
+        if not any(keyword in user_message for keyword in self.trigger_keywords):
+            return None
+
+        # 指令分发（AI可自主识别指令类型，调用对应工具）
+        if "创建" in user_message or "生成" in user_message or "建" in user_message:
+            # 提取参数，AI自主补全
+            from web_chat import llm_generate
+            param_prompt = f"""
+            从用户指令中提取3D建模参数，输出JSON格式，字段如下：
+            - model_name：模型名称，简短中文
+            - logic_content：模型对应的逻辑/记忆内容
+            - weight：模型权重，0.1~1.0之间的数字
+            用户指令：{user_message}
+            仅输出JSON，不要其他内容
+            """
+            param_json = llm_generate(param_prompt)
+            try:
+                params = json.loads(param_json)
+                return self.create_3d_model(
+                    user_command=user_message,
+                    model_name=params["model_name"],
+                    logic_content=params["logic_content"],
+                    weight=params["weight"]
+                )
+            except:
+                return self.create_3d_model(user_command=user_message, model_name="默认逻辑模型", logic_content=user_message, weight=0.5)
+
+        elif "查看" in user_message or "详情" in user_message:
+            model_id = [s for s in user_message.split() if s.startswith("ls3d_")]
+            if not model_id:
+                return "请提供要查看的模型唯一ID（ls3d_开头）"
+            return self.get_model_metadata(model_id[0])
+
+        elif "修改" in user_message or "更新" in user_message:
+            model_id = [s for s in user_message.split() if s.startswith("ls3d_")]
+            if not model_id:
+                return "请提供要修改的模型唯一ID（ls3d_开头）"
+            return self.update_3d_model(model_id[0], update_content=user_message)
+
+        elif "推演" in user_message or "复盘" in user_message:
+            model_id = [s for s in user_message.split() if s.startswith("ls3d_")]
+            if not model_id:
+                return "请提供要推演的模型唯一ID（ls3d_开头）"
+            return self.run_logic_deduction(model_id[0], deduction_goal=user_message)
+
+        else:
+            return None
+```
+
+### 4. 集成到现有技能管理器
+打开你之前的`skills.py`文件，新增以下内容，完全兼容现有技能：
+```python
+# 你现有的导入（保持不变）
+from windows_mcp import WindowsControlSkill
+from ai_search import WebSearchSkill
+from mcp_chrome import BrowserControlSkill
+from vision_skill import vision_skill_entry, load_all_models
+# 新增：导入LS3D-MCP工具
+from ls3d_mcp.ls3d_tools import LS3DMCPTool
+
+class SkillManager:
+    def __init__(self):
+        # 你现有的技能实例（完全不变）
+        self.windows_skill = WindowsControlSkill()
+        self.web_search_skill = WebSearchSkill()
+        self.browser_skill = BrowserControlSkill()
+        # 新增：3D建模MCP工具实例
+        self.ls3d_skill = LS3DMCPTool()
+        # 视觉技能标记（不变）
+        self.vision_skill_ready = False
+        # 技能列表，新增3D建模与逻辑推演
+        self.supported_skills = [
+            "Windows Control",
+            "Web Search",
+            "Browser Control",
+            "Image Recognition",
+            "3D Modeling & Logic Deduction"
+        ]
+
+    def preload_vision_skill(self):
+        # 你现有的预加载代码（不变）
+        if not self.vision_skill_ready:
+            print("[STW-TA] 正在预加载图像识别技能模型...")
+            load_all_models()
+            self.vision_skill_ready = True
+            print(f"[STW-TA] 技能加载完成：{self.supported_skills}")
+
+    def handle_user_command(self, user_message, image_path=None):
+        # 你现有的技能处理逻辑（完全不变）
+        windows_result = self.windows_skill.handle(user_message)
+        if windows_result:
+            return windows_result
+
+        search_result = self.web_search_skill.handle(user_message)
+        if search_result:
+            return search_result
+
+        browser_result = self.browser_skill.handle(user_message)
+        if browser_result:
+            return browser_result
+
+        vision_result = vision_skill_entry(user_message, image_path=image_path)
+        if vision_result:
+            return vision_result
+
+        # 新增：3D建模技能处理
+        ls3d_result = self.ls3d_skill.handle_command(user_message)
+        if ls3d_result:
+            return ls3d_result
+
+        # 无匹配技能，返回None，走正常LLM对话逻辑
+        return None
+```
+
+---
+
+## 四、用户侧：STW-TA 3D可视化客户端（浏览器直接访问，无需安装）
+和你现有的FastAPI服务无缝集成，启动`web_chat.py`即可直接访问，基于Three.js实现轻量化3D渲染，核心功能：
+1.  查看AI生成的所有3D模型，支持旋转、缩放、平移
+2.  点击模型物体，查看绑定的记忆详情、逻辑链、权重、推演历史
+3.  提交修改意见，直接写入AI记忆库，触发AI迭代模型与逻辑
+4.  查看所有模型的列表，按时间/权重筛选
+
+### 1. 前端3D查看器完整实现
+在你的项目根目录下，新建`templates`文件夹，新建文件`3d_viewer.html`，直接复制以下代码：
+```html
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>STW-TA 3D记忆模型查看器</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", sans-serif; }
+        body { background: #0f172a; color: #f8fafc; overflow: hidden; }
+        #app { display: flex; width: 100vw; height: 100vh; }
+        #model-list { width: 280px; background: #1e293b; padding: 20px; overflow-y: auto; border-right: 1px solid #334155; }
+        #model-list h2 { font-size: 18px; margin-bottom: 20px; color: #38bdf8; }
+        .model-item { padding: 12px; background: #0f172a; border-radius: 8px; margin-bottom: 10px; cursor: pointer; border: 1px solid #334155; transition: all 0.3s; }
+        .model-item:hover { border-color: #38bdf8; }
+        .model-item.active { border-color: #38bdf8; background: #172554; }
+        .model-name { font-weight: bold; margin-bottom: 4px; }
+        .model-id { font-size: 12px; color: #94a3b8; }
+        #viewer-container { flex: 1; position: relative; }
+        #canvas { width: 100%; height: 100%; }
+        #metadata-panel { position: absolute; top: 20px; right: 20px; width: 380px; max-height: 80vh; background: rgba(15, 23, 42, 0.95); border: 1px solid #334155; border-radius: 12px; padding: 20px; overflow-y: auto; backdrop-filter: blur(10px); }
+        #metadata-panel h3 { font-size: 16px; margin-bottom: 15px; color: #38bdf8; }
+        .metadata-item { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid #334155; }
+        .metadata-label { font-size: 12px; color: #94a3b8; margin-bottom: 4px; }
+        .metadata-value { font-size: 14px; line-height: 1.5; }
+        #feedback-area { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); width: 600px; background: rgba(15, 23, 42, 0.95); border: 1px solid #334155; border-radius: 12px; padding: 15px; backdrop-filter: blur(10px); }
+        #feedback-input { width: 100%; background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 12px; color: #f8fafc; font-size: 14px; margin-bottom: 10px; resize: none; }
+        #submit-feedback { width: 100%; padding: 10px; background: #38bdf8; border: none; border-radius: 8px; color: #0f172a; font-weight: bold; cursor: pointer; transition: all 0.3s; }
+        #submit-feedback:hover { background: #0ea5e9; }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <!-- 模型列表 -->
+        <div id="model-list">
+            <h2>STW-TA 3D记忆模型</h2>
+            <div id="model-list-content"></div>
+        </div>
+        <!-- 3D渲染画布 -->
+        <div id="viewer-container">
+            <canvas id="canvas"></canvas>
+            <!-- 元数据面板 -->
+            <div id="metadata-panel">
+                <h3>模型记忆详情</h3>
+                <div id="metadata-content">
+                    <p style="color: #94a3b8;">请选择一个模型查看详情</p>
+                </div>
+            </div>
+            <!-- 用户意见输入框 -->
+            <div id="feedback-area">
+                <textarea id="feedback-input" placeholder="请输入对模型的修改意见，AI将基于你的意见迭代模型与逻辑..."></textarea>
+                <button id="submit-feedback">提交修改意见</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Three.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/loaders/GLTFLoader.js"></script>
+
+    <script>
+        // 全局变量
+        let currentModelId = null;
+        let scene, camera, renderer, controls, currentModel;
+
+        // 初始化3D场景
+        function initViewer() {
+            // 场景
+            scene = new THREE.Scene();
+            scene.background = new THREE.Color(0x0f172a);
+
+            // 相机
+            camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerWidth, 0.1, 1000);
+            camera.position.set(5, 5, 10);
+
+            // 渲染器
+            renderer = new THREE.WebGLRenderer({ canvas: document.getElementById("canvas"), antialias: true });
+            renderer.setSize(document.getElementById("viewer-container").clientWidth, document.getElementById("viewer-container").clientHeight);
+
+            // 轨道控制
+            controls = new THREE.OrbitControls(camera, renderer.domElement);
+            controls.enableDamping = true;
+
+            // 灯光
+            const ambientLight = new THREE.AmbientLight(0xffffff, 0.8);
+            scene.add(ambientLight);
+            const directionalLight = new THREE.DirectionalLight(0xffffff, 1);
+            directionalLight.position.set(10, 10, 10);
+            scene.add(directionalLight);
+
+            // 动画循环
+            function animate() {
+                requestAnimationFrame(animate);
+                controls.update();
+                renderer.render(scene, camera);
+            }
+            animate();
+
+            // 窗口大小适配
+            window.addEventListener("resize", () => {
+                const width = document.getElementById("viewer-container").clientWidth;
+                const height = document.getElementById("viewer-container").clientHeight;
+                camera.aspect = width / height;
+                camera.updateProjectionMatrix();
+                renderer.setSize(width, height);
+            });
+        }
+
+        // 加载模型列表
+        async function loadModelList() {
+            const res = await fetch("/api/3d_model_list");
+            const data = await res.json();
+            const container = document.getElementById("model-list-content");
+            container.innerHTML = "";
+            data.models.forEach(model => {
+                const item = document.createElement("div");
+                item.className = "model-item";
+                item.dataset.modelId = model.model_unique_id;
+                item.dataset.modelPath = model.model_path;
+                item.innerHTML = `
+                    <div class="model-name">${model.model_name}</div>
+                    <div class="model-id">ID: ${model.model_unique_id}</div>
+                    <div class="model-id">权重: ${model.weight}</div>
+                `;
+                item.addEventListener("click", () => {
+                    document.querySelectorAll(".model-item").forEach(i => i.classList.remove("active"));
+                    item.classList.add("active");
+                    loadModel(model.model_path, model.model_unique_id);
+                });
+                container.appendChild(item);
+            });
+        }
+
+        // 加载3D模型
+        async function loadModel(modelPath, modelId) {
+            currentModelId = modelId;
+            // 移除旧模型
+            if (currentModel) {
+                scene.remove(currentModel);
+            }
+            // 加载新模型
+            const loader = new THREE.GLTFLoader();
+            loader.load(`/api/3d_model_file?path=${encodeURIComponent(modelPath)}`, (gltf) => {
+                currentModel = gltf.scene;
+                scene.add(currentModel);
+                // 自动适配相机位置
+                const box = new THREE.Box3().setFromObject(currentModel);
+                const size = box.getSize(new THREE.Vector3());
+                const maxDim = Math.max(size.x, size.y, size.z);
+                camera.position.set(maxDim * 2, maxDim * 2, maxDim * 3);
+                controls.target.set(0, 0, 0);
+                controls.update();
+            });
+            // 加载模型元数据
+            loadModelMetadata(modelId);
+        }
+
+        // 加载模型元数据（记忆详情）
+        async function loadModelMetadata(modelId) {
+            const res = await fetch(`/api/3d_model_metadata?model_id=${modelId}`);
+            const data = await res.json();
+            const container = document.getElementById("metadata-content");
+            if (!data.success) {
+                container.innerHTML = `<p style="color: #ef4444;">${data.message}</p>`;
+                return;
+            }
+            const meta = data.model_metadata;
+            container.innerHTML = `
+                <div class="metadata-item">
+                    <div class="metadata-label">模型名称</div>
+                    <div class="metadata-value">${meta.model_name}</div>
+                </div>
+                <div class="metadata-item">
+                    <div class="metadata-label">模型ID</div>
+                    <div class="metadata-value">${meta.model_unique_id}</div>
+                </div>
+                <div class="metadata-item">
+                    <div class="metadata-label">权重值</div>
+                    <div class="metadata-value">${meta.weight}</div>
+                </div>
+                <div class="metadata-item">
+                    <div class="metadata-label">绑定逻辑内容</div>
+                    <div class="metadata-value">${meta.logic_content}</div>
+                </div>
+                <div class="metadata-item">
+                    <div class="metadata-label">逻辑链</div>
+                    <div class="metadata-value">${meta.logic_chain.join(" → ")}</div>
+                </div>
+                <div class="metadata-item">
+                    <div class="metadata-label">创建时间</div>
+                    <div class="metadata-value">${new Date(meta.memory_timestamp).toLocaleString()}</div>
+                </div>
+                <div class="metadata-item">
+                    <div class="metadata-label">用户修改意见</div>
+                    <div class="metadata-value">${meta.user_feedback.length > 0 ? meta.user_feedback.map(f => `${new Date(f.timestamp).toLocaleString()}：${f.content}`).join("<br>") : "暂无修改意见"}</div>
+                </div>
+                <div class="metadata-item">
+                    <div class="metadata-label">推演历史</div>
+                    <div class="metadata-value">${meta.deduction_history.length > 0 ? meta.deduction_history.map(d => `${new Date(d.timestamp).toLocaleString()}：${d.deduction_goal}`).join("<br>") : "暂无推演记录"}</div>
+                </div>
+            `;
+        }
+
+        // 提交修改意见
+        document.getElementById("submit-feedback").addEventListener("click", async () => {
+            const feedback = document.getElementById("feedback-input").value.trim();
+            if (!feedback) {
+                alert("请输入修改意见");
+                return;
+            }
+            if (!currentModelId) {
+                alert("请先选择一个模型");
+                return;
+            }
+            const res = await fetch("/api/3d_model_feedback", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    model_id: currentModelId,
+                    feedback: feedback
+                })
+            });
+            const data = await res.json();
+            if (data.success) {
+                alert("修改意见提交成功，AI已更新模型与记忆库");
+                document.getElementById("feedback-input").value = "";
+                loadModelMetadata(currentModelId);
+                loadModelList();
+            } else {
+                alert(data.message);
+            }
+        });
+
+        // 页面加载完成初始化
+        window.addEventListener("DOMContentLoaded", () => {
+            initViewer();
+            loadModelList();
+        });
+    </script>
+</body>
+</html>
+```
+
+### 2. 后端API集成（web_chat.py新增接口）
+打开你的`web_chat.py`文件，新增以下接口，和现有服务完全兼容：
+```python
+# 你现有的导入（保持不变）
+from fastapi import FastAPI, UploadFile, File, Form, Request
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import HTMLResponse, FileResponse
+import uvicorn
+import os
+import json
+from skills import SkillManager
+from stw_ta_memory import MemoryManager
+# 其他你现有的导入...
+
+# 你现有的全局实例（保持不变）
+app = FastAPI(title="STW-TA System")
+skill_manager = SkillManager()
+memory_manager = MemoryManager()
+# 你现有的其他全局变量...
+
+# 你现有的startup事件（保持不变）
+@app.on_event("startup")
+async def startup_event():
+    skill_manager.preload_vision_skill()
+    print("[STW-TA] 系统启动完成，所有技能已就绪")
+
+# ==================== 新增：3D模型查看器页面路由 ====================
+@app.get("/3d-viewer", response_class=HTMLResponse)
+async def get_3d_viewer():
+    with open("templates/3d_viewer.html", "r", encoding="utf-8") as f:
+        html_content = f.read()
+    return HTMLResponse(content=html_content)
+
+# ==================== 新增：3D模型列表API ====================
+@app.get("/api/3d_model_list")
+async def get_3d_model_list():
+    # 从记忆库获取所有3D模型
+    all_thoughts = memory_manager.get_all_thoughts_by_type("LS3D_3D_Model")
+    models = []
+    for thought in all_thoughts:
+        meta = json.loads(thought.content)
+        models.append({
+            "model_unique_id": meta["model_unique_id"],
+            "model_name": meta["model_name"],
+            "weight": meta["weight"],
+            "model_path": thought.file_path
+        })
+    # 按时间倒序排列
+    models.sort(key=lambda x: x["model_unique_id"], reverse=True)
+    return {"success": True, "models": models}
+
+# ==================== 新增：3D模型文件API ====================
+@app.get("/api/3d_model_file")
+async def get_3d_model_file(path: str):
+    if not os.path.exists(path):
+        return {"success": False, "message": "模型文件不存在"}
+    return FileResponse(path)
+
+# ==================== 新增：3D模型元数据API ====================
+@app.get("/api/3d_model_metadata")
+async def get_3d_model_metadata(model_id: str):
+    return skill_manager.ls3d_skill.get_model_metadata(model_id)
+
+# ==================== 新增：用户修改意见提交API ====================
+@app.post("/api/3d_model_feedback")
+async def submit_3d_model_feedback(request: Request):
+    data = await request.json()
+    model_id = data.get("model_id")
+    feedback = data.get("feedback")
+    return skill_manager.ls3d_skill.update_3d_model(model_id, update_content=feedback)
+
+# 你现有的其他接口（/api/chat、/api/recognize_image等，完全保持不变）
+# ... 你现有的所有接口代码 ...
+
+# 你现有的启动代码（保持不变）
+if __name__ == "__main__":
+    uvicorn.run(app, host="0.0.0.0", port=8000)
+```
+
+---
+
+## 五、完整落地步骤（和你之前的集成流程完全对齐）
+```
+0/6 已完成
+环境准备，安装3D建模依赖
+开发LS3D-MCP 3D建模工具
+集成到现有SkillManager技能管理器
+开发用户侧3D可视化查看器
+新增后端API，更新web_chat.py
+启动服务测试全流程
+```
+
+### 步骤1：环境准备
+执行依赖安装命令：
+```bash
+pip install trimesh pygltflib numpy -i https://mirrors.aliyun.com/pypi/simple/
+```
+
+### 步骤2：创建LS3D-MCP工具
+在项目根目录新建`ls3d_mcp/ls3d_tools.py`，粘贴上面的完整代码。
+
+### 步骤3：集成到技能管理器
+修改`skills.py`，新增LS3D-MCP工具的导入与处理逻辑。
+
+### 步骤4：创建3D查看器前端
+新建`templates/3d_viewer.html`，粘贴上面的前端代码。
+
+### 步骤5：更新web_chat.py
+新增3D相关的路由与API接口，保持现有代码完全不变。
+
+### 步骤6：启动服务测试
+1.  杀掉占用端口的进程：`taskkill /F /IM python.exe 2>$null`
+2.  启动服务：`python web_chat.py`
+3.  访问主服务：`http://localhost:8000`
+4.  访问3D查看器：`http://localhost:8000/3d-viewer`
+
+---
+
+## 六、核心功能测试流程
+1.  **AI自主建模测试**：在主对话页面输入`给我建一个用户需求逻辑推演3D模型，核心逻辑是用户需要AI能通过3D建模推演记忆和逻辑，权重0.8`，AI会自动调用LS3D-MCP工具生成模型，绑定记忆库，返回模型ID。
+2.  **AI自主查看/推演测试**：输入`查看模型ID xxx的详情`，AI会自主读取模型元数据；输入`基于模型ID xxx做逻辑推演，目标是优化用户需求的逻辑链`，AI会完成推演，结果写入模型与记忆库。
+3.  **用户侧查看测试**：打开`http://localhost:8000/3d-viewer`，在左侧列表点击生成的模型，即可查看3D模型，旋转缩放，右侧查看绑定的记忆与逻辑详情。
+4.  **用户修改意见测试**：在3D查看器底部输入修改意见，点击提交，AI会自动更新模型与记忆库，刷新即可看到更新后的内容。
+
+---
+
+## 七、和现有能力的联动扩展
+1.  **与siglip图像识别联动**：AI可以识别用户上传的图片，基于图片内容生成3D模型，实现「图片→识别→3D建模→记忆绑定」全流程。
+2.  **与web搜索能力联动**：AI可以搜索最新信息，基于搜索结果生成3D逻辑模型，实现「搜索→信息提取→建模→逻辑推演」全流程。
+3.  **与Windows控制能力联动**：AI可以截图电脑屏幕，识别截图内容，生成3D模型，实现「屏幕截图→识别→建模→记忆」全流程。
+4.  **与永久记忆体系深度联动**：所有模型都是记忆库的一部分，AI可以随时调取历史模型，基于历史模型做迭代和推演，实现记忆的空间化可视化。

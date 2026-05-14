@@ -1,0 +1,17 @@
+{
+  "id": "mem_1777703557741_ad12c1f2",
+  "content": "AI: [生成错误] Incorrect image source. Must be a valid URL starting with `http://` or `https://`, a valid path to an image file, or a base64 encoded string. Got <|im_start|>system\n你是STW-TA 2.0，一个具有仿生认知架构的智能助手",
+  "modality": "text",
+  "tags": [
+    "chat"
+  ],
+  "weight": -0.10000000000000003,
+  "semantic_vector": [],
+  "metadata": {},
+  "created_at": "2026-05-02T14:32:37.741076",
+  "last_accessed": "2026-05-02T14:32:37.741076",
+  "access_count": 0,
+  "tier": "warm",
+  "parent_ids": [],
+  "child_ids": []
+}

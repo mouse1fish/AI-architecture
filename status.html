@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STW-TA 2.0 系统状态</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0a0a0f; color: #e0e0e0; min-height: 100vh; }
+        .top-bar { display: flex; align-items: center; justify-content: space-between; padding: 12px 24px; background: linear-gradient(135deg, #0d0d15 0%, #1a1a2e 100%); border-bottom: 1px solid #1a1a2e; }
+        .top-bar h1 { font-size: 18px; color: #00ff88; }
+        .top-bar .links { display: flex; gap: 12px; }
+        .top-bar .links a { color: #888; text-decoration: none; font-size: 13px; padding: 4px 12px; border: 1px solid #2a2a4e; border-radius: 4px; transition: all 0.2s; }
+        .top-bar .links a:hover { color: #00ff88; border-color: #00ff88; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 24px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 24px; }
+        .card { background: #1a1a2e; border: 1px solid #2a2a4e; border-radius: 12px; padding: 20px; }
+        .card h3 { font-size: 13px; color: #888; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+        .card .value { font-size: 28px; font-weight: bold; color: #00ff88; }
+        .card .sub { font-size: 12px; color: #666; margin-top: 4px; }
+        .section { background: #1a1a2e; border: 1px solid #2a2a4e; border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+        .section h2 { font-size: 16px; color: #00ff88; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 1px solid #2a2a4e; }
+        .row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #111; }
+        .row:last-child { border-bottom: none; }
+        .row .label { color: #aaa; font-size: 13px; }
+        .row .val { color: #e0e0e0; font-size: 13px; font-family: monospace; }
+        .tag { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; margin: 2px; }
+        .tag.green { background: #0a3d1a; color: #00ff88; border: 1px solid #00ff8833; }
+        .tag.blue { background: #0a1a3d; color: #4a9eff; border: 1px solid #4a9eff33; }
+        .tag.yellow { background: #3d3a0a; color: #ffcc00; border: 1px solid #ffcc0033; }
+        .tag.red { background: #3d0a0a; color: #ff4444; border: 1px solid #ff444433; }
+        .bar-bg { background: #111; border-radius: 4px; height: 8px; overflow: hidden; margin-top: 6px; }
+        .bar-fill { height: 100%; border-radius: 4px; transition: width 0.5s; }
+        .bar-fill.green { background: linear-gradient(90deg, #00ff88, #00cc6a); }
+        .bar-fill.blue { background: linear-gradient(90deg, #4a9eff, #2a7ecc); }
+        .bar-fill.yellow { background: linear-gradient(90deg, #ffcc00, #cc9900); }
+        .thought-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+        .thought-card { background: #111122; border: 1px solid #2a2a4e; border-radius: 8px; padding: 14px; }
+        .thought-card .name { font-size: 14px; font-weight: bold; margin-bottom: 8px; }
+        .thought-card .stat { font-size: 11px; color: #888; margin: 2px 0; }
+        .thought-card .caps { margin-top: 8px; }
+        .safety-list { list-style: none; }
+        .safety-list li { padding: 8px 12px; margin: 4px 0; background: #111122; border-radius: 6px; font-size: 13px; border-left: 3px solid #ff4444; }
+        .refresh-btn { position: fixed; bottom: 24px; right: 24px; padding: 12px 20px; background: #00ff88; color: #000; border: none; border-radius: 8px; font-size: 14px; font-weight: bold; cursor: pointer; z-index: 100; }
+        .refresh-btn:hover { background: #00cc6a; }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <h1>📊 STW-TA 2.0 系统状态</h1>
+        <div class="links">
+            <a href="/">💬 聊天</a>
+            <a href="/3d">🧊 3D查看器</a>
+        </div>
+    </div>
+    <div class="container" id="app">
+        <div class="grid" id="overview"></div>
+        <div class="section" id="hardware-section">
+            <h2>🖥️ 硬件信息</h2>
+            <div id="hardware"></div>
+        </div>
+        <div class="section">
+            <h2>🧠 小思维单元</h2>
+            <div class="thought-grid" id="thoughts"></div>
+        </div>
+        <div class="grid">
+            <div class="section">
+                <h2>💾 记忆存储</h2>
+                <div id="memory"></div>
+            </div>
+            <div class="section">
+                <h2>⚡ 调度器</h2>
+                <div id="scheduler"></div>
+            </div>
+        </div>
+        <div class="section">
+            <h2>🛡️ 安全规则</h2>
+            <ul class="safety-list" id="safety"></ul>
+        </div>
+    </div>
+    <button class="refresh-btn" onclick="loadData()">🔄 刷新</button>
+
+    <script>
+        function tag(text, cls) {
+            return `<span class="tag ${cls}">${text}</span>`;
+        }
+
+        function bar(pct, cls) {
+            return `<div class="bar-bg"><div class="bar-fill ${cls}" style="width:${pct}%"></div></div>`;
+        }
+
+        function formatBytes(bytes) {
+            if (bytes < 1024) return bytes + ' B';
+            if (bytes < 1048576) return (bytes / 1024).toFixed(1) + ' KB';
+            return (bytes / 1048576).toFixed(1) + ' MB';
+        }
+
+        function renderOverview(data) {
+            const si = data.system_info || {};
+            const ms = data.memory_stats || {};
+            const ss = data.scheduler_stats || {};
+            const es = data.evolution_status || {};
+            const totalMem = (ms.hot?.count || 0) + (ms.warm?.count || 0) + (ms.cold?.count || 0) + (ms.archive?.count || 0);
+            const el = document.getElementById('overview');
+            el.innerHTML = `
+                <div class="card">
+                    <h3>运行状态</h3>
+                    <div class="value">${tag('运行中', 'green')}</div>
+                    <div class="sub">运行时间: ${si.uptime_seconds || 0}秒</div>
+                </div>
+                <div class="card">
+                    <h3>记忆总数</h3>
+                    <div class="value">${totalMem}</div>
+                    <div class="sub">热${ms.hot?.count || 0} 温${ms.warm?.count || 0} 冷${ms.cold?.count || 0} 归档${ms.archive?.count || 0}</div>
+                </div>
+                <div class="card">
+                    <h3>调度任务</h3>
+                    <div class="value">${ss.total_completed || 0}/${ss.total_dispatched || 0}</div>
+                    <div class="sub">失败${ss.total_failed || 0} 超时${ss.total_timeout || 0} 队列${ss.queue_size || 0}</div>
+                </div>
+                <div class="card">
+                    <h3>进化驱动</h3>
+                    <div class="value">${es.running ? tag('活跃', 'green') : tag('停止', 'red')}</div>
+                    <div class="sub">心跳${es.tick_count || 0}次 间隔${es.heartbeat_interval || 0}秒</div>
+                </div>
+            `;
+        }
+
+        function renderHardware(data) {
+            const si = data.system_info || {};
+            const su = si.storage_usage || {};
+            const gpu = si.gpu || {};
+            const el = document.getElementById('hardware');
+            const totalStorage = Object.values(su).reduce((a, b) => a + b, 0);
+            el.innerHTML = `
+                <div class="row"><span class="label">平台</span><span class="val">${si.platform} ${si.arch}</span></div>
+                <div class="row"><span class="label">CPU核心</span><span class="val">${si.cpu_count} 核</span></div>
+                <div class="row"><span class="label">GPU</span><span class="val">${gpu.available ? gpu.name : '无 (CPU模式)'}</span></div>
+                <div class="row"><span class="label">计算设备</span><span class="val">${tag(si.device, si.device === 'cuda' ? 'green' : 'yellow')}</span></div>
+                <div class="row"><span class="label">精度等级</span><span class="val">${si.precision_level}</span></div>
+                <div class="row"><span class="label">最优线程数</span><span class="val">${si.optimal_workers}</span></div>
+                <div class="row"><span class="label">存储总占用</span><span class="val">${formatBytes(totalStorage)}</span></div>
+                <div style="margin-top:12px">
+                    ${Object.entries(su).map(([k, v]) => `
+                        <div style="display:flex;justify-content:space-between;font-size:12px;color:#888;margin:4px 0">
+                            <span>${k}</span><span>${formatBytes(v)}</span>
+                        </div>
+                        ${bar(Math.min(v / Math.max(totalStorage, 1) * 100, 100), 'blue')}
+                    `).join('')}
+                </div>
+            `;
+        }
+
+        function renderThoughts(data) {
+            const thoughts = data.mini_thoughts || {};
+            const el = document.getElementById('thoughts');
+            el.innerHTML = Object.entries(thoughts).map(([k, t]) => {
+                const statusCls = t.status === 'idle' ? 'green' : t.status === 'executing' ? 'yellow' : 'blue';
+                return `
+                    <div class="thought-card">
+                        <div class="name">${t.type} ${tag(t.status, statusCls)}</div>
+                        <div class="stat">权重: ${t.weight} | 执行: ${t.execution_count}次 | 错误: ${t.error_count}次</div>
+                        <div class="caps">${(t.capabilities || []).map(c => tag(c, 'blue')).join('')}</div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderMemory(data) {
+            const ms = data.memory_stats || {};
+            const tiers = [
+                { key: 'hot', name: '热记忆', color: 'red', desc: '1天内活跃' },
+                { key: 'warm', name: '温记忆', color: 'yellow', desc: '30天内' },
+                { key: 'cold', name: '冷记忆', color: 'blue', desc: '1年内' },
+                { key: 'archive', name: '归档', color: 'green', desc: '长期存储' },
+            ];
+            const el = document.getElementById('memory');
+            const maxCount = Math.max(...tiers.map(t => ms[t.key]?.count || 0), 1);
+            el.innerHTML = tiers.map(t => {
+                const d = ms[t.key] || {};
+                const modalities = Object.entries(d.modalities || {});
+                return `
+                    <div class="row">
+                        <span class="label">${t.name} <span style="color:#555;font-size:11px">(${t.desc})</span></span>
+                        <span class="val">${d.count || 0} 条 | 权重${(d.avg_weight || 0).toFixed(2)}</span>
+                    </div>
+                    ${bar((d.count || 0) / maxCount * 100, t.color)}
+                    ${modalities.length ? `<div style="margin:4px 0">${modalities.map(([m, c]) => tag(`${m}:${c}`, 'blue')).join('')}</div>` : ''}
+                `;
+            }).join('');
+        }
+
+        function renderScheduler(data) {
+            const ss = data.scheduler_stats || {};
+            const el = document.getElementById('scheduler');
+            const total = ss.total_dispatched || 1;
+            el.innerHTML = `
+                <div class="row"><span class="label">已调度</span><span class="val">${ss.total_dispatched || 0}</span></div>
+                <div class="row"><span class="label">已完成</span><span class="val" style="color:#00ff88">${ss.total_completed || 0}</span></div>
+                <div class="row"><span class="label">失败</span><span class="val" style="color:#ff4444">${ss.total_failed || 0}</span></div>
+                <div class="row"><span class="label">超时</span><span class="val" style="color:#ffcc00">${ss.total_timeout || 0}</span></div>
+                <div class="row"><span class="label">队列中</span><span class="val">${ss.queue_size || 0}</span></div>
+                <div class="row"><span class="label">活跃任务</span><span class="val">${ss.active_tasks || 0}</span></div>
+                <div class="row"><span class="label">最大线程</span><span class="val">${ss.max_workers || 0}</span></div>
+                <div style="margin-top:8px">
+                    <div style="font-size:11px;color:#888;margin-bottom:4px">完成率</div>
+                    ${bar((ss.total_completed || 0) / total * 100, 'green')}
+                </div>
+            `;
+        }
+
+        function renderSafety(data) {
+            const rules = data.safety_rules || [];
+            const el = document.getElementById('safety');
+            el.innerHTML = rules.map(r => `<li>${r}</li>`).join('');
+        }
+
+        async function loadData() {
+            try {
+                const res = await fetch('/api/status/json');
+                const data = await res.json();
+                renderOverview(data);
+                renderHardware(data);
+                renderThoughts(data);
+                renderMemory(data);
+                renderScheduler(data);
+                renderSafety(data);
+            } catch (e) {
+                document.getElementById('app').innerHTML = `<div style="text-align:center;padding:60px;color:#ff4444"><h2>❌ 无法连接服务器</h2><p>${e.message}</p></div>`;
+            }
+        }
+
+        loadData();
+        setInterval(loadData, 10000);
+    </script>
+</body>
+</html>

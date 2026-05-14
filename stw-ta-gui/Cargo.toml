@@ -1,0 +1,20 @@
+[package]
+name = "stw-ta-gui"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "stw-ta-gui"
+path = "src/main.rs"
+
+[dependencies]
+stw_ta_core = { path = "../stw-ta-core" }
+tokio = { version = "1.35", features = ["full"] }
+axum = "0.7"
+tower = "0.4"
+tower-http = { version = "0.5", features = ["fs", "cors"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"

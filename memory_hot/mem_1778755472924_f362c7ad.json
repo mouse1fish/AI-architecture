@@ -1,0 +1,17 @@
+{
+  "id": "mem_1778755472924_f362c7ad",
+  "content": "AI: [Language] Processed: 你好...",
+  "modality": "text",
+  "tags": [
+    "conversation"
+  ],
+  "weight": 0.16999999999999998,
+  "semantic_vector": [],
+  "metadata": {},
+  "created_at": "2026-05-14T18:44:32.924585",
+  "last_accessed": "2026-05-14T18:44:32.924585",
+  "access_count": 0,
+  "tier": "hot",
+  "parent_ids": [],
+  "child_ids": []
+}

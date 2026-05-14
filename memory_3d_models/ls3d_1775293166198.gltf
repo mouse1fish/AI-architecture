@@ -1,0 +1,280 @@
+{
+  "extras": {
+    "model_unique_id": "ls3d_1775293166198",
+    "model_name": "\u73b0\u4ee3\u6781\u7b80\u684c\u5b50",
+    "logic_content": "\u73b0\u4ee3\u6781\u7b80\u4e3b\u4e49\u684c\u5b50\u8bbe\u8ba1\uff1a\u6df1\u8272\u54d1\u5149\u684c\u9762\uff0c\u5706\u89d2\u8fb9\u7f18\uff0c\u9690\u85cf\u5f0f\u6536\u7eb3\uff0c\u5d4c\u5165\u5f0f\u63d2\u5ea7\uff0c\u5c3a\u5bf860x45x75cm\uff0c\u653e\u7f6e\u5728\u9759\u8c27\u7a7a\u95f4\u623f\u95f4\u4e2d\u592e",
+    "weight": 0.8,
+    "logic_chain": [
+      "logic_core",
+      "logic_node_0"
+    ],
+    "created_at": "2026-04-04T16:59:26.198863",
+    "objects": [
+      {
+        "name": "logic_core",
+        "type": "sphere",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.8,
+          1.8,
+          1.8
+        ],
+        "color": "#00ff88",
+        "logic": "\u6838\u5fc3\u903b\u8f91"
+      },
+      {
+        "name": "logic_node_0",
+        "type": "box",
+        "position": [
+          3.3,
+          0,
+          0.0
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "color": "#ff6b6b",
+        "logic": "\u73b0\u4ee3\u6781\u7b80\u4e3b\u4e49\u684c\u5b50\u8bbe\u8ba1\uff1a\u6df1\u8272\u54d1\u5149\u684c\u9762\uff0c\u5706\u89d2\u8fb9\u7f18\uff0c\u9690\u85cf\u5f0f\u6536\u7eb3\uff0c\u5d4c\u5165\u5f0f\u63d2\u5ea7\uff0c\u5c3a\u5bf860x45x75cm\uff0c\u653e\u7f6e"
+      }
+    ]
+  },
+  "accessors": [
+    {
+      "bufferView": 0,
+      "byteOffset": 0,
+      "componentType": 5125,
+      "normalized": false,
+      "count": 960,
+      "type": "SCALAR",
+      "max": [
+        161.0
+      ],
+      "min": [
+        0.0
+      ]
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 162,
+      "type": "VEC3",
+      "max": [
+        1.7999999523162842,
+        1.7999999523162842,
+        1.7999999523162842
+      ],
+      "min": [
+        -1.7999999523162842,
+        -1.7999999523162842,
+        -1.7999999523162842
+      ]
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 0,
+      "componentType": 5121,
+      "normalized": true,
+      "count": 162,
+      "type": "VEC4",
+      "max": [
+        0.0,
+        255.0,
+        136.0,
+        255.0
+      ],
+      "min": [
+        0.0,
+        255.0,
+        136.0,
+        255.0
+      ]
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 0,
+      "componentType": 5125,
+      "normalized": false,
+      "count": 36,
+      "type": "SCALAR",
+      "max": [
+        7.0
+      ],
+      "min": [
+        0.0
+      ]
+    },
+    {
+      "bufferView": 4,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "normalized": false,
+      "count": 8,
+      "type": "VEC3",
+      "max": [
+        3.700000047683716,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "min": [
+        2.9000000953674316,
+        -0.4000000059604645,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "bufferView": 5,
+      "byteOffset": 0,
+      "componentType": 5121,
+      "normalized": true,
+      "count": 8,
+      "type": "VEC4",
+      "max": [
+        255.0,
+        107.0,
+        107.0,
+        255.0
+      ],
+      "min": [
+        255.0,
+        107.0,
+        107.0,
+        255.0
+      ]
+    }
+  ],
+  "asset": {
+    "generator": "pygltflib@v1.16.5",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 3840
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 0,
+      "byteLength": 1944
+    },
+    {
+      "buffer": 2,
+      "byteOffset": 0,
+      "byteLength": 648
+    },
+    {
+      "buffer": 3,
+      "byteOffset": 0,
+      "byteLength": 144
+    },
+    {
+      "buffer": 4,
+      "byteOffset": 0,
+      "byteLength": 96
+    },
+    {
+      "buffer": 5,
+      "byteOffset": 0,
+      "byteLength": 32
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "gltf_buffer_0.bin",
+      "byteLength": 3840
+    },
+    {
+      "uri": "gltf_buffer_1.bin",
+      "byteLength": 1944
+    },
+    {
+      "uri": "gltf_buffer_2.bin",
+      "byteLength": 648
+    },
+    {
+      "uri": "gltf_buffer_3.bin",
+      "byteLength": 144
+    },
+    {
+      "uri": "gltf_buffer_4.bin",
+      "byteLength": 96
+    },
+    {
+      "uri": "gltf_buffer_5.bin",
+      "byteLength": 32
+    }
+  ],
+  "meshes": [
+    {
+      "extras": {
+        "shape": "sphere",
+        "radius": 1.0
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "COLOR_0": 2
+          },
+          "indices": 0,
+          "mode": 4
+        }
+      ],
+      "name": "geometry_0"
+    },
+    {
+      "extras": {
+        "shape": "box",
+        "extents": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 4,
+            "COLOR_0": 5
+          },
+          "indices": 3,
+          "mode": 4
+        }
+      ],
+      "name": "geometry_1"
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1,
+        2
+      ],
+      "name": "world"
+    },
+    {
+      "mesh": 0,
+      "name": "logic_core"
+    },
+    {
+      "mesh": 1,
+      "name": "logic_node_0"
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ]
+}
